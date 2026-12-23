@@ -1,0 +1,23 @@
+{
+ "data": "sft",
+ "seed": 0,
+ "lr": 0.0001,
+ "steps": 300,
+ "pilot": true,
+ "validation": {
+  "0": {
+   "loss": 1.5725983461041924,
+   "n": 35238,
+   "first_response_token_top1": 0.428
+  },
+  "300": {
+   "loss": 1.5062198315232922,
+   "n": 35238,
+   "first_response_token_top1": 0.472
+  }
+ },
+ "n_train_examples": 13599,
+ "seconds": 305.27118015289307,
+ "train_seconds": 232.3592348098755,
+ "gpu": "NVIDIA H200"
+}

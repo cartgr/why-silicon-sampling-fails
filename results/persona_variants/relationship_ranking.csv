@@ -1,0 +1,69 @@
+comparison,model,population,n_personas,rho,lo,hi,equivalent,eq_lo,eq_hi,flag,n_surveys,mean_pairs_per_survey
+number_of_personas,qwen3b,"personas, first 25",25,0.1126,0.0237,0.1936,8.6,2.6,30,interpolated,10,501.4000
+number_of_personas,qwen3b,"personas, first 50",50,0.1123,0.0161,0.2156,8.5,2.4,33,interpolated,10,556.3000
+number_of_personas,qwen3b,"personas, first 100",100,0.1224,0.0127,0.2475,11,2.3,41,interpolated,10,560.6000
+number_of_personas,qwen3b,"personas, first 200",200,0.1310,0.0273,0.2412,12,2.7,40,interpolated,10,561.9000
+number_of_personas,qwen3b,"personas, first 500",500,0.1288,0.0156,0.2501,12,2.4,47,interpolated,10,562.0000
+number_of_personas,qwen3b,"personas, first 1000",1000,0.1504,0.0255,0.2804,15,2.7,56,interpolated,10,562.0000
+number_of_personas,qwen3b,"personas, first 2000",2000,0.1655,0.0362,0.2992,18,2.9,70,interpolated,10,562.0000
+number_of_personas,qwen3b,"direct estimate",,0.0494,-0.0240,0.1245,3.7,1.0,21,interpolated,10,
+number_of_personas,qwen7b,"personas, first 25",25,0.1083,-0.0007,0.2324,9.3,1.0,35,interpolated,10,408.8000
+number_of_personas,qwen7b,"personas, first 50",50,0.1123,0.0171,0.2176,10,2.6,32,interpolated,10,439.9000
+number_of_personas,qwen7b,"personas, first 100",100,0.1287,0.0329,0.2363,13,3.1,37,interpolated,10,489.5000
+number_of_personas,qwen7b,"personas, first 200",200,0.1302,0.0168,0.2531,13,2.5,41,interpolated,10,506.1000
+number_of_personas,qwen7b,"personas, first 500",500,0.1514,0.0296,0.2822,16,2.9,58,interpolated,10,511.3000
+number_of_personas,qwen7b,"personas, first 1000",1000,0.1843,0.0573,0.3193,26,4.8,74,interpolated,10,536.5000
+number_of_personas,qwen7b,"personas, first 2000",2000,0.1981,0.0687,0.3340,29,5.8,84,interpolated,10,556.6000
+number_of_personas,qwen7b,"direct estimate",,0.0047,-0.0743,0.0747,2.1,1.0,4.3,interpolated,10,
+number_of_personas,qwen14b,"personas, first 25",25,0.0976,0.0359,0.1753,7.6,3.6,20,interpolated,10,450.2000
+number_of_personas,qwen14b,"personas, first 50",50,0.1420,0.0789,0.2268,15,5.6,41,interpolated,10,513.4000
+number_of_personas,qwen14b,"personas, first 100",100,0.1507,0.0598,0.2470,16,4.9,44,interpolated,10,529.1000
+number_of_personas,qwen14b,"personas, first 200",200,0.1785,0.0832,0.2846,24,6.3,72,interpolated,10,546.4000
+number_of_personas,qwen14b,"personas, first 500",500,0.2189,0.1014,0.3385,36,11,93,interpolated,10,558.0000
+number_of_personas,qwen14b,"personas, first 1000",1000,0.2525,0.1309,0.3759,51,16,120,interpolated,10,558.6000
+number_of_personas,qwen14b,"personas, first 2000",2000,0.2623,0.1243,0.4024,56,17,141,interpolated,10,559.2000
+number_of_personas,qwen14b,"direct estimate",,0.1112,0.0298,0.2006,7.9,2.8,27,interpolated,10,
+number_of_personas,haiku,"personas, first 25",25,0.1355,0.0267,0.2504,14,2.8,36,interpolated,10,360.1000
+number_of_personas,haiku,"personas, first 50",50,0.1203,-0.0005,0.2473,11,1.0,28,interpolated,10,394.6000
+number_of_personas,haiku,"personas, first 100",100,0.1622,0.0410,0.2883,18,3.8,42,interpolated,10,434.0000
+number_of_personas,haiku,"personas, first 200",200,0.2139,0.1119,0.3339,32,15,61,interpolated,10,475.5000
+number_of_personas,haiku,"personas, first 500",500,0.2425,0.1495,0.3520,42,22,77,interpolated,10,487.6000
+number_of_personas,haiku,"personas, first 1000",1000,0.2463,0.1401,0.3692,44,22,77,interpolated,10,497.8000
+number_of_personas,haiku,"personas, first 2000",2000,0.2597,0.1577,0.3747,50,24,93,interpolated,10,502.9000
+number_of_personas,haiku,"direct estimate",,0.2839,0.1819,0.3894,64,32,136,interpolated,10,
+number_of_personas,luna,"personas, first 25",25,0.1228,0.0056,0.2475,12,2.1,31,interpolated,10,202.9000
+number_of_personas,luna,"personas, first 50",50,0.1080,-0.0131,0.2459,9.6,1.0,25,interpolated,10,257.0000
+number_of_personas,luna,"personas, first 100",100,0.1606,0.0563,0.2820,18,4.6,40,interpolated,10,283.0000
+number_of_personas,luna,"personas, first 200",200,0.1837,0.0825,0.3017,25,7.4,72,interpolated,10,329.6000
+number_of_personas,luna,"personas, first 500",500,0.1832,0.0708,0.3079,25,6.6,53,interpolated,10,354.6000
+number_of_personas,luna,"personas, first 1000",1000,0.1709,0.0735,0.2853,21,5.2,50,interpolated,10,380.2000
+number_of_personas,luna,"personas, first 2000",2000,0.1811,0.0789,0.2950,24,5.7,65,interpolated,10,389.4000
+number_of_personas,luna,"direct estimate",,0.3316,0.2178,0.4521,98,39,263,interpolated,10,
+corrected_shares,luna,"as generated",200,0.1837,0.0825,0.3017,25,7.4,72,interpolated,10,329.6000
+corrected_shares,luna,"answer shares corrected within groups",200,0.0999,0.0091,0.2162,8.0,2.3,16,interpolated,10,556.8000
+corrected_shares,sol,"as generated",200,0.1425,0.0528,0.2565,15,3.7,40,interpolated,10,311.8000
+corrected_shares,sol,"answer shares corrected within groups",200,0.0949,0.0143,0.2068,7.2,2.4,16,interpolated,10,557.3000
+corrected_shares,astra,"as generated",200,0.1575,0.0642,0.2822,16,4.0,50,interpolated,10,343.6000
+corrected_shares,astra,"answer shares corrected within groups",200,0.0994,0.0319,0.1937,7.4,2.9,15,interpolated,10,557.3000
+corrected_shares,haiku,"as generated",200,0.2139,0.1119,0.3339,32,15,61,interpolated,10,475.5000
+corrected_shares,haiku,"answer shares corrected within groups",200,0.1108,0.0158,0.2469,9.4,2.5,21,interpolated,10,557.3000
+corrected_shares,sonnet,"as generated",200,0.2259,0.1228,0.3450,34,15,83,interpolated,10,413.6000
+corrected_shares,sonnet,"answer shares corrected within groups",200,0.1411,0.0449,0.2703,15,3.7,32,interpolated,10,557.3000
+corrected_shares,opus,"as generated",200,0.2284,0.1337,0.3522,37,19,85,interpolated,10,460.3000
+corrected_shares,opus,"answer shares corrected within groups",200,0.1777,0.0843,0.3107,24,9.4,52,interpolated,10,557.3000
+real_samples,real,"real sample of 200",200,0.4130,0.2709,0.5589,203,192,213,interpolated,10,555.0000
+real_samples,real,"real sample of 200, answers shuffled within groups",200,0.0306,0.0128,0.0507,2.7,2.4,3.0,interpolated,10,555.0700
+request_format,luna,"whole questionnaire in one request",200,0.1837,0.0825,0.3017,25,7.4,72,interpolated,10,329.6000
+request_format,luna,"one question per request",200,0.1972,0.0986,0.3148,28,13,55,interpolated,10,365.0000
+request_format,haiku,"whole questionnaire in one request",200,0.2139,0.1119,0.3339,32,15,61,interpolated,10,475.5000
+request_format,haiku,"one question per request",200,0.2329,0.1294,0.3426,38,14,79,interpolated,10,495.9000
+temperature,qwen7b,"temperature 1",200,0.2046,0.1366,0.2707,31,12,72,interpolated,10,554.1000
+temperature,qwen7b,"temperature 1.5",200,0.1894,0.1180,0.2580,27,9.9,60,interpolated,10,561.6000
+reasoning,luna,"reasoning effort low",200,0.1837,0.0825,0.3017,25,7.4,72,interpolated,10,329.6000
+reasoning,luna,"reasoning switched off",200,0.2051,0.1190,0.2935,30,12,92,interpolated,10,314.6000
+personas_per_request,luna,"one persona per request",200,0.1837,0.0825,0.3017,25,7.4,72,interpolated,10,329.6000
+personas_per_request,luna,"ten personas of one group per request",200,0.2819,0.1966,0.3816,64,27,205,interpolated,10,453.4000
+personas_per_request,luna,"direct estimate",,0.3316,0.2178,0.4521,98,39,263,interpolated,10,
+personas_per_request,haiku,"one persona per request",200,0.2139,0.1119,0.3339,32,15,61,interpolated,10,475.5000
+personas_per_request,haiku,"ten personas of one group per request",200,0.2569,0.1615,0.3675,48,23,99,interpolated,10,529.4000
+personas_per_request,haiku,"direct estimate",,0.2839,0.1819,0.3894,64,32,136,interpolated,10,

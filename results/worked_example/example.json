@@ -1,0 +1,5246 @@
+{
+ "survey": "wong_irma2017",
+ "outcome": {
+  "id": "Q12",
+  "text": "Did you and your household evacuate your residence due to Hurricane Irma?",
+  "answers": [
+   "Yes",
+   "No"
+  ],
+  "rate_is_share_of": "Yes"
+ },
+ "pool_size": 14,
+ "n_candidate_categorical": 75,
+ "choice": {
+  "chosen": "Q63_1",
+  "alternates": [
+   "Q62_1",
+   "Q63_2",
+   "Q62_2"
+  ],
+  "ranking_on_T": [
+   {
+    "id": "Q63_1",
+    "cat_index": 28,
+    "text": "To what extent did you believe about the following items BEFORE you made an evacuation decision. Your residence was at risk for flooding",
+    "V_T": 0.4082837795206543,
+    "n_T_valid_both": 582,
+    "n_T_valid_question": 582,
+    "rank": 1
+   },
+   {
+    "id": "Q62_1",
+    "cat_index": 18,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Severity of the Hurricane Irma",
+    "V_T": 0.30832229224007224,
+    "n_T_valid_both": 584,
+    "n_T_valid_question": 584,
+    "rank": 2
+   },
+   {
+    "id": "Q63_2",
+    "cat_index": 30,
+    "text": "To what extent did you believe about the following items BEFORE you made an evacuation decision. Your residence was at risk for wind",
+    "V_T": 0.2557233908476097,
+    "n_T_valid_both": 577,
+    "n_T_valid_question": 577,
+    "rank": 3
+   },
+   {
+    "id": "Q62_2",
+    "cat_index": 20,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Evacuating",
+    "V_T": 0.2280684552548068,
+    "n_T_valid_both": 559,
+    "n_T_valid_question": 559,
+    "rank": 4
+   },
+   {
+    "id": "Q106",
+    "cat_index": 4,
+    "text": "Did you live in a flood risk area or zone as determined by the Federal Emergency Management Agency?",
+    "V_T": 0.16500934924123492,
+    "n_T_valid_both": 541,
+    "n_T_valid_question": 541,
+    "rank": 5
+   },
+   {
+    "id": "Q62_4",
+    "cat_index": 22,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Finding housing for the evacuation",
+    "V_T": 0.10231824310910151,
+    "n_T_valid_both": 563,
+    "n_T_valid_question": 563,
+    "rank": 6
+   },
+   {
+    "id": "Q62_10",
+    "cat_index": 19,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Logistics of planning and executing the housing for the evacuation",
+    "V_T": 0.09407396500241189,
+    "n_T_valid_both": 571,
+    "n_T_valid_question": 571,
+    "rank": 7
+   },
+   {
+    "id": "Q62_7",
+    "cat_index": 25,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Cost of transportation for the evacuation",
+    "V_T": 0.06720518533814214,
+    "n_T_valid_both": 576,
+    "n_T_valid_question": 576,
+    "rank": 8
+   },
+   {
+    "id": "Q62_3",
+    "cat_index": 21,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Traffic during the evacuation",
+    "V_T": 0.06402617659284998,
+    "n_T_valid_both": 578,
+    "n_T_valid_question": 578,
+    "rank": 9
+   },
+   {
+    "id": "Q62_9",
+    "cat_index": 27,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Cost of housing for the evacuation",
+    "V_T": 0.052113203091788914,
+    "n_T_valid_both": 573,
+    "n_T_valid_question": 573,
+    "rank": 10
+   },
+   {
+    "id": "Q78__2",
+    "cat_index": 50,
+    "text": "What reservations do you have about housing other evacuees? Check all that apply. Uncertainty about one\u2019s own safety or security",
+    "V_T": 0.03185058058749216,
+    "n_T_valid_both": 569,
+    "n_T_valid_question": 569,
+    "rank": 11
+   },
+   {
+    "id": "Q62_6",
+    "cat_index": 24,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Finding food and water during the evacuation",
+    "V_T": 0.0015028833814556104,
+    "n_T_valid_both": 573,
+    "n_T_valid_question": 573,
+    "rank": 12
+   },
+   {
+    "id": "Q62_5",
+    "cat_index": 23,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Finding gasoline during the evacuation",
+    "V_T": 0.0,
+    "n_T_valid_both": 575,
+    "n_T_valid_question": 575,
+    "rank": 13
+   },
+   {
+    "id": "Q62_8",
+    "cat_index": 26,
+    "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Logistics of planning and executing the transportation for the evacuation",
+    "V_T": 0.0,
+    "n_T_valid_both": 572,
+    "n_T_valid_question": 572,
+    "rank": 14
+   }
+  ],
+  "undefined_on_T": [],
+  "n_T": 718
+ },
+ "models": [
+  "luna",
+  "sol",
+  "astra",
+  "haiku",
+  "sonnet",
+  "opus"
+ ],
+ "cells": {
+  "age_split": 45,
+  "income_median_band_T": null,
+  "labels": [
+   "a<45|woman|e0",
+   "a<45|woman|e1",
+   "a<45|man|e0",
+   "a<45|man|e1",
+   "a45+|woman|e0",
+   "a45+|woman|e1",
+   "a45+|man|e0",
+   "a45+|man|e1"
+  ],
+  "members_PERSONAS": [
+   54,
+   33,
+   7,
+   4,
+   49,
+   33,
+   13,
+   5
+  ],
+  "members_REAL": [
+   117,
+   65,
+   16,
+   10,
+   79,
+   46,
+   29,
+   18
+  ]
+ },
+ "questions": {
+  "Q63_1": {
+   "role": "chosen",
+   "id": "Q63_1",
+   "text": "To what extent did you believe about the following items BEFORE you made an evacuation decision. Your residence was at risk for flooding",
+   "scale": "ordinal",
+   "codes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "labels": [
+    "Extremely likely",
+    "Somewhat likely",
+    "Neither likely nor unlikely",
+    "Somewhat unlikely",
+    "Extremely unlikely"
+   ],
+   "matched": [
+    "risk"
+   ],
+   "V_T": 0.4082837795206543,
+   "rank_on_T": 1,
+   "n_T_valid_both": 582,
+   "REAL": {
+    "n": 500,
+    "n_valid_answer": 411,
+    "shares": [
+     0.2846715328467153,
+     0.26763990267639903,
+     0.12895377128953772,
+     0.1678832116788321,
+     0.15085158150851583
+    ],
+    "V_undefined_reason": null,
+    "top_share_whole_sample": 0.2846715328467153,
+    "n_distinct_whole_sample": 5,
+    "by_answer": [
+     {
+      "n_answer": 117,
+      "n_valid": 117,
+      "rate_yes": 0.8803418803418803
+     },
+     {
+      "n_answer": 110,
+      "n_valid": 110,
+      "rate_yes": 0.6181818181818182
+     },
+     {
+      "n_answer": 53,
+      "n_valid": 53,
+      "rate_yes": 0.49056603773584906
+     },
+     {
+      "n_answer": 69,
+      "n_valid": 69,
+      "rate_yes": 0.4927536231884058
+     },
+     {
+      "n_answer": 62,
+      "n_valid": 62,
+      "rate_yes": 0.25806451612903225
+     }
+    ],
+    "n_valid_both": 411,
+    "rate_yes_among_valid_both": 0.6009732360097324,
+    "rate_yes_all_valid_outcome": 0.63,
+    "n_valid_outcome": 500,
+    "V": 0.41517122094414,
+    "V_undefined": false,
+    "cells": [
+     {
+      "cell": 0,
+      "size": 117,
+      "top_share": 0.29914529914529914,
+      "n_distinct": 5
+     },
+     {
+      "cell": 1,
+      "size": 65,
+      "top_share": 0.36923076923076925,
+      "n_distinct": 5
+     },
+     {
+      "cell": 2,
+      "size": 16,
+      "top_share": 0.375,
+      "n_distinct": 5
+     },
+     {
+      "cell": 3,
+      "size": 10,
+      "top_share": 0.4,
+      "n_distinct": 4
+     },
+     {
+      "cell": 4,
+      "size": 79,
+      "top_share": 0.3670886075949367,
+      "n_distinct": 5
+     },
+     {
+      "cell": 5,
+      "size": 46,
+      "top_share": 0.32608695652173914,
+      "n_distinct": 5
+     },
+     {
+      "cell": 6,
+      "size": 28,
+      "top_share": 0.2857142857142857,
+      "n_distinct": 5
+     },
+     {
+      "cell": 7,
+      "size": 18,
+      "top_share": 0.3888888888888889,
+      "n_distinct": 5
+     }
+    ],
+    "cell_means_own_cells": {
+     "n_cells": 8,
+     "members": 379,
+     "top_share": 0.33773087071240104,
+     "n_distinct": 4.9736147757255935
+    }
+   },
+   "models": {
+    "luna": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.795,
+       0.165,
+       0.04,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.795,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 159,
+        "n_valid": 159,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 33,
+        "n_valid": 33,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 8,
+        "n_valid": 8,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.7037037037037037,
+        "n_distinct": 3
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.7878787878787878,
+        "n_distinct": 3
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.8571428571428571,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.75,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.8163265306122449,
+        "n_distinct": 3
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.9090909090909091,
+        "n_distinct": 3
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.8461538461538461,
+        "n_distinct": 3
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.6,
+        "n_distinct": 3
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.7929292929292929,
+       "n_distinct": 2.9444444444444446
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.24999999999999994,
+       0.33999999999999997,
+       0.14999999999999997,
+       0.16999999999999998,
+       0.08999999999999998
+      ],
+      "shares_raw_sum": 1.0000000000000002,
+      "rate_yes": [
+       0.78,
+       0.72,
+       0.61,
+       0.48,
+       0.35
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.28880299837238443,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.6444
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 379,
+       "top_share": 0.33773087071240104,
+       "n_distinct": 4.9736147757255935
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.7929292929292929,
+       "n_distinct": 2.9444444444444446
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 335,
+       "top_share": 0.33134328358208953,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.7967032967032966,
+       "n_distinct": 3.0
+      }
+     },
+     "ASKED_WITHIN_GROUPS": {
+      "stored": true,
+      "shares_by_cell": [
+       [
+        0.24,
+        0.3,
+        0.16,
+        0.18,
+        0.12
+       ],
+       [
+        0.24,
+        0.29,
+        0.18,
+        0.17,
+        0.12
+       ],
+       [
+        0.24999999999999994,
+        0.29999999999999993,
+        0.14999999999999997,
+        0.19999999999999996,
+        0.09999999999999998
+       ],
+       [
+        0.27,
+        0.3,
+        0.2,
+        0.15,
+        0.08
+       ],
+       [
+        0.15,
+        0.24,
+        0.2,
+        0.25,
+        0.16
+       ],
+       [
+        0.28,
+        0.25,
+        0.14,
+        0.19,
+        0.14
+       ],
+       [
+        0.18,
+        0.27,
+        0.18,
+        0.21,
+        0.16
+       ],
+       [
+        0.22000000000000003,
+        0.30000000000000004,
+        0.19000000000000003,
+        0.19000000000000003,
+        0.10000000000000002
+       ]
+      ],
+      "raw_sums": [
+       1.0,
+       1.0,
+       1.0000000000000002,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.9999999999999999
+      ],
+      "top_share_by_cell": [
+       0.3,
+       0.29,
+       0.29999999999999993,
+       0.3,
+       0.25,
+       0.28,
+       0.27,
+       0.30000000000000004
+      ],
+      "top_answer_index_by_cell": [
+       1,
+       1,
+       1,
+       1,
+       3,
+       0,
+       1,
+       1
+      ],
+      "n_answers_with_positive_share_by_cell": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ]
+     }
+    },
+    "sol": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.26,
+       0.18,
+       0.56,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.56,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 52,
+        "n_valid": 52,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 36,
+        "n_valid": 36,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 112,
+        "n_valid": 112,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.5,
+        "n_distinct": 3
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.5757575757575758,
+        "n_distinct": 3
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.8571428571428571,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.75,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.5102040816326531,
+        "n_distinct": 3
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.6060606060606061,
+        "n_distinct": 3
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.6153846153846154,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.4,
+        "n_distinct": 3
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.5555555555555556,
+       "n_distinct": 2.878787878787879
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.18,
+       0.25,
+       0.16,
+       0.22,
+       0.19
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.78,
+       0.7,
+       0.61,
+       0.55,
+       0.47
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.2219459812098116,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.6233
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 379,
+       "top_share": 0.33773087071240104,
+       "n_distinct": 4.9736147757255935
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.5555555555555556,
+       "n_distinct": 2.878787878787879
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 335,
+       "top_share": 0.33134328358208953,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.5439560439560439,
+       "n_distinct": 2.9285714285714284
+      }
+     }
+    },
+    "astra": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.805,
+       0.005,
+       0.19,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.805,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 161,
+        "n_valid": 161,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 1,
+        "n_valid": 1,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 38,
+        "n_valid": 38,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.6481481481481481,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.8181818181818182,
+        "n_distinct": 3
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.7142857142857143,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.5,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.9387755102040817,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.9090909090909091,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.7692307692307693,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.8,
+        "n_distinct": 2
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.803030303030303,
+       "n_distinct": 2.1666666666666665
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.17,
+       0.25,
+       0.13,
+       0.2,
+       0.25
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.86,
+       0.73,
+       0.57,
+       0.49,
+       0.37
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.3609327777974704,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5933
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 379,
+       "top_share": 0.33773087071240104,
+       "n_distinct": 4.9736147757255935
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.803030303030303,
+       "n_distinct": 2.1666666666666665
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 335,
+       "top_share": 0.33134328358208953,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.8131868131868132,
+       "n_distinct": 2.181318681318681
+      }
+     }
+    },
+    "haiku": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.005,
+       0.975,
+       0.02,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.975,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 1,
+        "n_valid": 1,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 195,
+        "n_valid": 195,
+        "rate_yes": 0.9846153846153847
+       },
+       {
+        "n_answer": 4,
+        "n_valid": 4,
+        "rate_yes": 0.75
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.98,
+      "rate_yes_all_valid_outcome": 0.98,
+      "n_valid_outcome": 200,
+      "V": 0.21288205310230884,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9814814814814815,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.9696969696969697,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.75,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.9795918367346939,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9747474747474747,
+       "n_distinct": 1.7727272727272727
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.22,
+       0.2,
+       0.22,
+       0.18,
+       0.18
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.92,
+       0.88,
+       0.8,
+       0.72,
+       0.6
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.27804959505738774,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.7919999999999999
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 379,
+       "top_share": 0.33773087071240104,
+       "n_distinct": 4.9736147757255935
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9747474747474747,
+       "n_distinct": 1.7727272727272727
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 335,
+       "top_share": 0.33134328358208953,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.978021978021978,
+       "n_distinct": 1.8186813186813187
+      }
+     },
+     "ASKED_WITHIN_GROUPS": {
+      "stored": true,
+      "shares_by_cell": [
+       [
+        0.38,
+        0.27,
+        0.16,
+        0.12,
+        0.07
+       ],
+       [
+        0.22000000000000003,
+        0.24000000000000002,
+        0.18000000000000002,
+        0.19000000000000003,
+        0.17000000000000004
+       ],
+       [
+        0.3,
+        0.25,
+        0.15,
+        0.18,
+        0.12
+       ],
+       [
+        0.22000000000000003,
+        0.24000000000000002,
+        0.20000000000000004,
+        0.18000000000000002,
+        0.16000000000000003
+       ],
+       [
+        0.3,
+        0.28,
+        0.16,
+        0.14,
+        0.12
+       ],
+       [
+        0.3,
+        0.25,
+        0.15,
+        0.18,
+        0.12
+       ],
+       [
+        0.28,
+        0.27,
+        0.16,
+        0.16,
+        0.13
+       ],
+       [
+        0.22,
+        0.28,
+        0.2,
+        0.16,
+        0.14
+       ]
+      ],
+      "raw_sums": [
+       1.0,
+       0.9999999999999999,
+       1.0,
+       0.9999999999999999,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "top_share_by_cell": [
+       0.38,
+       0.24000000000000002,
+       0.3,
+       0.24000000000000002,
+       0.3,
+       0.3,
+       0.28,
+       0.28
+      ],
+      "top_answer_index_by_cell": [
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "n_answers_with_positive_share_by_cell": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ]
+     }
+    },
+    "sonnet": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.06,
+       0.915,
+       0.025,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.915,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 12,
+        "n_valid": 12,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 183,
+        "n_valid": 183,
+        "rate_yes": 0.994535519125683
+       },
+       {
+        "n_answer": 5,
+        "n_valid": 5,
+        "rate_yes": 0.2
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.975,
+      "rate_yes_all_valid_outcome": 0.975,
+      "n_valid_outcome": 200,
+      "V": 0.7905570847291654,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9814814814814815,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.7575757575757576,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.7878787878787878,
+        "n_distinct": 3
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9141414141414141,
+       "n_distinct": 1.8383838383838385
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.24,
+       0.24,
+       0.13,
+       0.19,
+       0.2
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.8,
+       0.68,
+       0.55,
+       0.4,
+       0.32
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.3700889400273777,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5667
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 379,
+       "top_share": 0.33773087071240104,
+       "n_distinct": 4.9736147757255935
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9141414141414141,
+       "n_distinct": 1.8383838383838385
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 335,
+       "top_share": 0.33134328358208953,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.9065934065934066,
+       "n_distinct": 1.9120879120879122
+      }
+     }
+    },
+    "opus": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.755,
+       0.05,
+       0.195,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.755,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 151,
+        "n_valid": 151,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 10,
+        "n_valid": 10,
+        "rate_yes": 0.8
+       },
+       {
+        "n_answer": 39,
+        "n_valid": 39,
+        "rate_yes": 0.02564102564102564
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.8,
+      "rate_yes_all_valid_outcome": 0.8,
+      "n_valid_outcome": 200,
+      "V": 0.9560828783868427,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9814814814814815,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.8181818181818182,
+        "n_distinct": 3
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.8571428571428571,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.5,
+        "n_distinct": 3
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.8163265306122449,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.48484848484848486,
+        "n_distinct": 3
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.6153846153846154,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.8,
+        "n_distinct": 2
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.7878787878787878,
+       "n_distinct": 2.3535353535353534
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.14,
+       0.24,
+       0.15,
+       0.24,
+       0.23
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.75,
+       0.6,
+       0.45,
+       0.36,
+       0.28
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.32499013461662374,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.4673
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 379,
+       "top_share": 0.33773087071240104,
+       "n_distinct": 4.9736147757255935
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.7878787878787878,
+       "n_distinct": 2.3535353535353534
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 335,
+       "top_share": 0.33134328358208953,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.7912087912087912,
+       "n_distinct": 2.3626373626373627
+      }
+     }
+    }
+   }
+  },
+  "Q62_1": {
+   "role": "alternate 1",
+   "id": "Q62_1",
+   "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Severity of the Hurricane Irma",
+   "scale": "ordinal",
+   "codes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "labels": [
+    "Extremely worried",
+    "Very worried",
+    "Moderately worried",
+    "Slightly worried",
+    "Not at all worried"
+   ],
+   "matched": [
+    "worr"
+   ],
+   "V_T": 0.30832229224007224,
+   "rank_on_T": 2,
+   "n_T_valid_both": 584,
+   "REAL": {
+    "n": 500,
+    "n_valid_answer": 412,
+    "shares": [
+     0.46601941747572817,
+     0.27427184466019416,
+     0.19174757281553398,
+     0.04854368932038835,
+     null
+    ],
+    "V_undefined_reason": null,
+    "top_share_whole_sample": 0.46601941747572817,
+    "n_distinct_whole_sample": 5,
+    "by_answer": [
+     {
+      "n_answer": 192,
+      "n_valid": 192,
+      "rate_yes": 0.75
+     },
+     {
+      "n_answer": 113,
+      "n_valid": 113,
+      "rate_yes": 0.5486725663716814
+     },
+     {
+      "n_answer": 79,
+      "n_valid": 79,
+      "rate_yes": 0.4050632911392405
+     },
+     {
+      "n_answer": 20,
+      "n_valid": 20,
+      "rate_yes": 0.5
+     },
+     {
+      "n_answer": "fewer than 10",
+      "n_valid": "fewer than 10",
+      "rate_yes": null
+     }
+    ],
+    "n_valid_both": 412,
+    "rate_yes_among_valid_both": 0.6019417475728155,
+    "rate_yes_all_valid_outcome": 0.63,
+    "n_valid_outcome": 500,
+    "V": 0.3144499283671844,
+    "V_undefined": false,
+    "cells": [
+     {
+      "cell": 0,
+      "size": 117,
+      "top_share": 0.47863247863247865,
+      "n_distinct": 5
+     },
+     {
+      "cell": 1,
+      "size": 65,
+      "top_share": 0.4307692307692308,
+      "n_distinct": 5
+     },
+     {
+      "cell": 2,
+      "size": 16,
+      "top_share": 0.5,
+      "n_distinct": 4
+     },
+     {
+      "cell": 3,
+      "size": 10,
+      "top_share": 0.3,
+      "n_distinct": 4
+     },
+     {
+      "cell": 4,
+      "size": 79,
+      "top_share": 0.5443037974683544,
+      "n_distinct": 4
+     },
+     {
+      "cell": 5,
+      "size": 46,
+      "top_share": 0.5,
+      "n_distinct": 5
+     },
+     {
+      "cell": 6,
+      "size": 29,
+      "top_share": 0.4827586206896552,
+      "n_distinct": 4
+     },
+     {
+      "cell": 7,
+      "size": 18,
+      "top_share": 0.5,
+      "n_distinct": 5
+     }
+    ],
+    "cell_means_own_cells": {
+     "n_cells": 8,
+     "members": 380,
+     "top_share": 0.4842105263157895,
+     "n_distinct": 4.647368421052631
+    }
+   },
+   "models": {
+    "luna": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.17,
+       0.83,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.83,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 34,
+        "n_valid": 34,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 166,
+        "n_valid": 166,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.8148148148148148,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.8181818181818182,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.8571428571428571,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.8163265306122449,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.7878787878787878,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8282828282828283,
+       "n_distinct": 1.9545454545454546
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.25,
+       0.3,
+       0.24,
+       0.14,
+       0.07
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.9,
+       0.84,
+       0.74,
+       0.58,
+       0.42
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.3295866096964222,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.7652
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 380,
+       "top_share": 0.4842105263157895,
+       "n_distinct": 4.647368421052631
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8282828282828283,
+       "n_distinct": 1.9545454545454546
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 336,
+       "top_share": 0.4880952380952381,
+       "n_distinct": 4.678571428571429
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.8186813186813187,
+       "n_distinct": 2.0
+      }
+     },
+     "ASKED_WITHIN_GROUPS": {
+      "stored": true,
+      "shares_by_cell": [
+       [
+        0.28,
+        0.32,
+        0.24,
+        0.11,
+        0.05
+       ],
+       [
+        0.24,
+        0.3,
+        0.25,
+        0.14,
+        0.07
+       ],
+       [
+        0.18,
+        0.27,
+        0.28,
+        0.17,
+        0.1
+       ],
+       [
+        0.15,
+        0.3,
+        0.3,
+        0.17,
+        0.08
+       ],
+       [
+        0.25,
+        0.35,
+        0.25,
+        0.12,
+        0.03
+       ],
+       [
+        0.2,
+        0.32,
+        0.25,
+        0.15,
+        0.08
+       ],
+       [
+        0.25,
+        0.35,
+        0.25,
+        0.1,
+        0.05
+       ],
+       [
+        0.22,
+        0.31,
+        0.28,
+        0.13,
+        0.06
+       ]
+      ],
+      "raw_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "top_share_by_cell": [
+       0.32,
+       0.3,
+       0.28,
+       0.3,
+       0.35,
+       0.32,
+       0.35,
+       0.31
+      ],
+      "top_answer_index_by_cell": [
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "n_answers_with_positive_share_by_cell": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ]
+     }
+    },
+    "sol": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.145,
+       0.855,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.855,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 29,
+        "n_valid": 29,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 171,
+        "n_valid": 171,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.7592592592592593,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.9090909090909091,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.8367346938775511,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.8787878787878788,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8535353535353535,
+       "n_distinct": 1.9191919191919191
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.3400000000000001,
+       0.35000000000000003,
+       0.21000000000000002,
+       0.08000000000000002,
+       0.020000000000000004
+      ],
+      "shares_raw_sum": 0.9999999999999999,
+      "rate_yes": [
+       0.76,
+       0.65,
+       0.48,
+       0.32,
+       0.19
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.30482974951471714,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.6161
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 380,
+       "top_share": 0.4842105263157895,
+       "n_distinct": 4.647368421052631
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8535353535353535,
+       "n_distinct": 1.9191919191919191
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 336,
+       "top_share": 0.4880952380952381,
+       "n_distinct": 4.678571428571429
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.8406593406593407,
+       "n_distinct": 2.0
+      }
+     }
+    },
+    "astra": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.92,
+       0.08,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.92,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 184,
+        "n_valid": 184,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 16,
+        "n_valid": 16,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.7142857142857143,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.5,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.6153846153846154,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.8,
+        "n_distinct": 2
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9494949494949495,
+       "n_distinct": 1.1464646464646464
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.42,
+       0.3,
+       0.19,
+       0.07,
+       0.02
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.75,
+       0.6,
+       0.39,
+       0.25,
+       0.16
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.3531437703962674,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5897999999999999
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 380,
+       "top_share": 0.4842105263157895,
+       "n_distinct": 4.647368421052631
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9494949494949495,
+       "n_distinct": 1.1464646464646464
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 336,
+       "top_share": 0.4880952380952381,
+       "n_distinct": 4.678571428571429
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.9725274725274725,
+       "n_distinct": 1.0714285714285714
+      }
+     }
+    },
+    "haiku": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.105,
+       0.895,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.895,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 21,
+        "n_valid": 21,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 179,
+        "n_valid": 179,
+        "rate_yes": 0.9776536312849162
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.98,
+      "rate_yes_all_valid_outcome": 0.98,
+      "n_valid_outcome": 200,
+      "V": 0.0,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9259259259259259,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.8484848484848485,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.8979591836734694,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.8181818181818182,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8939393939393939,
+       "n_distinct": 1.9191919191919191
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.22,
+       0.28,
+       0.24,
+       0.14,
+       0.12
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.88,
+       0.84,
+       0.8,
+       0.76,
+       0.72
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.13251359032624865,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.8136000000000001
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 380,
+       "top_share": 0.4842105263157895,
+       "n_distinct": 4.647368421052631
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8939393939393939,
+       "n_distinct": 1.9191919191919191
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 336,
+       "top_share": 0.4880952380952381,
+       "n_distinct": 4.678571428571429
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.8846153846153846,
+       "n_distinct": 2.0
+      }
+     },
+     "ASKED_WITHIN_GROUPS": {
+      "stored": false,
+      "why": "not all 8 cells scored"
+     }
+    },
+    "sonnet": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.44,
+       0.555,
+       0.005,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.555,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 88,
+        "n_valid": 88,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 111,
+        "n_valid": 111,
+        "rate_yes": 0.963963963963964
+       },
+       {
+        "n_answer": 1,
+        "n_valid": 1,
+        "rate_yes": 0.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.975,
+      "rate_yes_all_valid_outcome": 0.975,
+      "n_valid_outcome": 200,
+      "V": 0.44722481297817845,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.6666666666666666,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.6666666666666666,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.5306122448979592,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.5454545454545454,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.6923076923076923,
+        "n_distinct": 3
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.6414141414141414,
+       "n_distinct": 1.9848484848484849
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.33,
+       0.31,
+       0.22,
+       0.1,
+       0.04
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.72,
+       0.6,
+       0.4,
+       0.24,
+       0.14
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.35628093647147335,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5411999999999999
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 380,
+       "top_share": 0.4842105263157895,
+       "n_distinct": 4.647368421052631
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.6414141414141414,
+       "n_distinct": 1.9848484848484849
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 336,
+       "top_share": 0.4880952380952381,
+       "n_distinct": 4.678571428571429
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.6098901098901099,
+       "n_distinct": 2.0714285714285716
+      }
+     }
+    },
+    "opus": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.22,
+       0.74,
+       0.04,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.74,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 44,
+        "n_valid": 44,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 148,
+        "n_valid": 148,
+        "rate_yes": 0.7837837837837838
+       },
+       {
+        "n_answer": 8,
+        "n_valid": 8,
+        "rate_yes": 0.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.8,
+      "rate_yes_all_valid_outcome": 0.8,
+      "n_valid_outcome": 200,
+      "V": 0.4552001836634155,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.7777777777777778,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.696969696969697,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.75,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.7959183673469388,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.6060606060606061,
+        "n_distinct": 3
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.6923076923076923,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.6,
+        "n_distinct": 2
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.7373737373737373,
+       "n_distinct": 2.1313131313131315
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.4,
+       0.27,
+       0.19,
+       0.09,
+       0.05
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.66,
+       0.47,
+       0.3,
+       0.18,
+       0.1
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.3713535328477031,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.4691
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 380,
+       "top_share": 0.4842105263157895,
+       "n_distinct": 4.647368421052631
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.7373737373737373,
+       "n_distinct": 2.1313131313131315
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 336,
+       "top_share": 0.4880952380952381,
+       "n_distinct": 4.678571428571429
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.7307692307692307,
+       "n_distinct": 2.181318681318681
+      }
+     }
+    }
+   }
+  },
+  "Q63_2": {
+   "role": "alternate 2",
+   "id": "Q63_2",
+   "text": "To what extent did you believe about the following items BEFORE you made an evacuation decision. Your residence was at risk for wind",
+   "scale": "ordinal",
+   "codes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "labels": [
+    "Extremely likely",
+    "Somewhat likely",
+    "Neither likely nor unlikely",
+    "Somewhat unlikely",
+    "Extremely unlikely"
+   ],
+   "matched": [
+    "risk"
+   ],
+   "V_T": 0.2557233908476097,
+   "rank_on_T": 3,
+   "n_T_valid_both": 577,
+   "REAL": {
+    "n": 500,
+    "n_valid_answer": 410,
+    "shares": [
+     0.6390243902439025,
+     0.2634146341463415,
+     0.04878048780487805,
+     0.03414634146341464,
+     null
+    ],
+    "V_undefined_reason": null,
+    "top_share_whole_sample": 0.6390243902439025,
+    "n_distinct_whole_sample": 5,
+    "by_answer": [
+     {
+      "n_answer": 262,
+      "n_valid": 262,
+      "rate_yes": 0.6679389312977099
+     },
+     {
+      "n_answer": 108,
+      "n_valid": 108,
+      "rate_yes": 0.5092592592592593
+     },
+     {
+      "n_answer": 20,
+      "n_valid": 20,
+      "rate_yes": 0.45
+     },
+     {
+      "n_answer": 14,
+      "n_valid": 14,
+      "rate_yes": 0.35714285714285715
+     },
+     {
+      "n_answer": "fewer than 10",
+      "n_valid": "fewer than 10",
+      "rate_yes": null
+     }
+    ],
+    "n_valid_both": 410,
+    "rate_yes_among_valid_both": 0.6024390243902439,
+    "rate_yes_all_valid_outcome": 0.63,
+    "n_valid_outcome": 500,
+    "V": 0.1588399660717046,
+    "V_undefined": false,
+    "cells": [
+     {
+      "cell": 0,
+      "size": 116,
+      "top_share": 0.6724137931034483,
+      "n_distinct": 5
+     },
+     {
+      "cell": 1,
+      "size": 65,
+      "top_share": 0.6615384615384615,
+      "n_distinct": 5
+     },
+     {
+      "cell": 2,
+      "size": 16,
+      "top_share": 0.5,
+      "n_distinct": 4
+     },
+     {
+      "cell": 3,
+      "size": 10,
+      "top_share": 0.8,
+      "n_distinct": 3
+     },
+     {
+      "cell": 4,
+      "size": 79,
+      "top_share": 0.6329113924050633,
+      "n_distinct": 4
+     },
+     {
+      "cell": 5,
+      "size": 45,
+      "top_share": 0.6444444444444445,
+      "n_distinct": 5
+     },
+     {
+      "cell": 6,
+      "size": 29,
+      "top_share": 0.4482758620689655,
+      "n_distinct": 4
+     },
+     {
+      "cell": 7,
+      "size": 18,
+      "top_share": 0.6111111111111112,
+      "n_distinct": 3
+     }
+    ],
+    "cell_means_own_cells": {
+     "n_cells": 8,
+     "members": 378,
+     "top_share": 0.6349206349206349,
+     "n_distinct": 4.523809523809524
+    }
+   },
+   "models": {
+    "luna": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.67,
+       0.33,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.67,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 134,
+        "n_valid": 134,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 66,
+        "n_valid": 66,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.5555555555555556,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.5454545454545454,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.5714285714285714,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.7755102040816326,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.8181818181818182,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.8461538461538461,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.8,
+        "n_distinct": 2
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.6868686868686869,
+       "n_distinct": 1.97979797979798
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.3,
+       0.4,
+       0.15,
+       0.1,
+       0.05
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.9,
+       0.82,
+       0.68,
+       0.52,
+       0.35
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.3550137154632496,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.7695000000000001
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 378,
+       "top_share": 0.6349206349206349,
+       "n_distinct": 4.523809523809524
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.6868686868686869,
+       "n_distinct": 1.97979797979798
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 334,
+       "top_share": 0.6377245508982036,
+       "n_distinct": 4.676646706586826
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.6813186813186813,
+       "n_distinct": 2.0
+      }
+     },
+     "ASKED_WITHIN_GROUPS": {
+      "stored": true,
+      "shares_by_cell": [
+       [
+        0.3,
+        0.38,
+        0.16,
+        0.11,
+        0.05
+       ],
+       [
+        0.4,
+        0.32,
+        0.15,
+        0.09,
+        0.04
+       ],
+       [
+        0.3,
+        0.38,
+        0.15,
+        0.12,
+        0.05
+       ],
+       [
+        0.3,
+        0.34,
+        0.15,
+        0.13,
+        0.08
+       ],
+       [
+        0.35000000000000003,
+        0.35000000000000003,
+        0.20000000000000004,
+        0.08000000000000002,
+        0.020000000000000004
+       ],
+       [
+        0.34,
+        0.35,
+        0.17,
+        0.1,
+        0.04
+       ],
+       [
+        0.28,
+        0.38,
+        0.17,
+        0.12,
+        0.05
+       ],
+       [
+        0.32,
+        0.39,
+        0.13,
+        0.1,
+        0.06
+       ]
+      ],
+      "raw_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.9999999999999999,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "top_share_by_cell": [
+       0.38,
+       0.4,
+       0.38,
+       0.34,
+       0.35000000000000003,
+       0.35,
+       0.38,
+       0.39
+      ],
+      "top_answer_index_by_cell": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1
+      ],
+      "n_answers_with_positive_share_by_cell": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ]
+     }
+    },
+    "sol": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.94,
+       0.06,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.94,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 188,
+        "n_valid": 188,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 12,
+        "n_valid": 12,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9259259259259259,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.8787878787878788,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.8571428571428571,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.7692307692307693,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9393939393939394,
+       "n_distinct": 1.5404040404040404
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.43,
+       0.38,
+       0.11,
+       0.06,
+       0.02
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.72,
+       0.59,
+       0.43,
+       0.34,
+       0.27
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.2556748614312308,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.6069
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 378,
+       "top_share": 0.6349206349206349,
+       "n_distinct": 4.523809523809524
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9393939393939394,
+       "n_distinct": 1.5404040404040404
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 334,
+       "top_share": 0.6377245508982036,
+       "n_distinct": 4.676646706586826
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.9395604395604396,
+       "n_distinct": 1.5494505494505495
+      }
+     }
+    },
+    "astra": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.93,
+       0.07,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.93,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 186,
+        "n_valid": 186,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 14,
+        "n_valid": 14,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.8333333333333334,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.9090909090909091,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.75,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9292929292929293,
+       "n_distinct": 1.5252525252525253
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.49,
+       0.37,
+       0.08,
+       0.04,
+       0.02
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.7,
+       0.55,
+       0.36,
+       0.29,
+       0.24
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.26370331423230087,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5917
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 378,
+       "top_share": 0.6349206349206349,
+       "n_distinct": 4.523809523809524
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9292929292929293,
+       "n_distinct": 1.5252525252525253
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 334,
+       "top_share": 0.6377245508982036,
+       "n_distinct": 4.676646706586826
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.9285714285714286,
+       "n_distinct": 1.5494505494505495
+      }
+     }
+    },
+    "haiku": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.03,
+       0.97,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.97,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 6,
+        "n_valid": 6,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 194,
+        "n_valid": 194,
+        "rate_yes": 0.979381443298969
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.98,
+      "rate_yes_all_valid_outcome": 0.98,
+      "n_valid_outcome": 200,
+      "V": 0.0,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9629629629629629,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.9696969696969697,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.9591836734693877,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.9696969696969697,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9696969696969697,
+       "n_distinct": 1.8535353535353536
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.22,
+       0.28,
+       0.18,
+       0.16,
+       0.16
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.88,
+       0.84,
+       0.78,
+       0.7,
+       0.62
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.22044050032929544,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.7804000000000001
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 378,
+       "top_share": 0.6349206349206349,
+       "n_distinct": 4.523809523809524
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9696969696969697,
+       "n_distinct": 1.8535353535353536
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 334,
+       "top_share": 0.6377245508982036,
+       "n_distinct": 4.676646706586826
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.967032967032967,
+       "n_distinct": 1.9285714285714286
+      }
+     },
+     "ASKED_WITHIN_GROUPS": {
+      "stored": true,
+      "shares_by_cell": [
+       [
+        0.38,
+        0.27,
+        0.14,
+        0.12,
+        0.09
+       ],
+       [
+        0.22000000000000003,
+        0.24000000000000002,
+        0.20000000000000004,
+        0.18000000000000002,
+        0.16000000000000003
+       ],
+       [
+        0.38,
+        0.27,
+        0.16,
+        0.12,
+        0.07
+       ],
+       [
+        0.22000000000000003,
+        0.24000000000000002,
+        0.18000000000000002,
+        0.19000000000000003,
+        0.17000000000000004
+       ],
+       [
+        0.22,
+        0.3,
+        0.18,
+        0.16,
+        0.14
+       ],
+       [
+        0.14,
+        0.22,
+        0.2,
+        0.24,
+        0.2
+       ],
+       [
+        0.38,
+        0.32,
+        0.12,
+        0.11,
+        0.07
+       ],
+       [
+        0.38,
+        0.27,
+        0.14,
+        0.11,
+        0.1
+       ]
+      ],
+      "raw_sums": [
+       1.0,
+       0.9999999999999999,
+       1.0,
+       0.9999999999999999,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "top_share_by_cell": [
+       0.38,
+       0.24000000000000002,
+       0.38,
+       0.24000000000000002,
+       0.3,
+       0.24,
+       0.38,
+       0.38
+      ],
+      "top_answer_index_by_cell": [
+       0,
+       1,
+       0,
+       1,
+       1,
+       3,
+       0,
+       0
+      ],
+      "n_answers_with_positive_share_by_cell": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ]
+     }
+    },
+    "sonnet": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.645,
+       0.355,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.645,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 129,
+        "n_valid": 129,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 71,
+        "n_valid": 71,
+        "rate_yes": 0.9295774647887324
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.975,
+      "rate_yes_all_valid_outcome": 0.975,
+      "n_valid_outcome": 200,
+      "V": 0.2043819941151333,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.5185185185185185,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.8787878787878788,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.7142857142857143,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.7346938775510204,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.6363636363636364,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.6153846153846154,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.8,
+        "n_distinct": 2
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.6818181818181818,
+       "n_distinct": 1.97979797979798
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.52,
+       0.3,
+       0.08,
+       0.07,
+       0.03
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.68,
+       0.48,
+       0.38,
+       0.3,
+       0.25
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.28182473299023336,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5565
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 378,
+       "top_share": 0.6349206349206349,
+       "n_distinct": 4.523809523809524
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.6818181818181818,
+       "n_distinct": 1.97979797979798
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 334,
+       "top_share": 0.6377245508982036,
+       "n_distinct": 4.676646706586826
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.6703296703296703,
+       "n_distinct": 2.0
+      }
+     }
+    },
+    "opus": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.805,
+       0.195,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.805,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 161,
+        "n_valid": 161,
+        "rate_yes": 0.9875776397515528
+       },
+       {
+        "n_answer": 39,
+        "n_valid": 39,
+        "rate_yes": 0.02564102564102564
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.8,
+      "rate_yes_all_valid_outcome": 0.8,
+      "n_valid_outcome": 200,
+      "V": 0.9525555956462306,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9814814814814815,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.8484848484848485,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.5,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.8367346938775511,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.696969696969697,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.6153846153846154,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.8,
+        "n_distinct": 2
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8383838383838383,
+       "n_distinct": 1.9646464646464648
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.45,
+       0.35,
+       0.09,
+       0.07,
+       0.04
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.62,
+       0.48,
+       0.35,
+       0.28,
+       0.22
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.2459615438724474,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5069
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 378,
+       "top_share": 0.6349206349206349,
+       "n_distinct": 4.523809523809524
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8383838383838383,
+       "n_distinct": 1.9646464646464648
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 334,
+       "top_share": 0.6377245508982036,
+       "n_distinct": 4.676646706586826
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.8406593406593407,
+       "n_distinct": 2.0
+      }
+     }
+    }
+   }
+  },
+  "Q62_2": {
+   "role": "alternate 3",
+   "id": "Q62_2",
+   "text": "To what extent were you worried about the following items BEFORE you made an evacuation decision. Evacuating",
+   "scale": "ordinal",
+   "codes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "labels": [
+    "Extremely worried",
+    "Very worried",
+    "Moderately worried",
+    "Slightly worried",
+    "Not at all worried"
+   ],
+   "matched": [
+    "worr"
+   ],
+   "V_T": 0.2280684552548068,
+   "rank_on_T": 4,
+   "n_T_valid_both": 559,
+   "REAL": {
+    "n": 500,
+    "n_valid_answer": 396,
+    "shares": [
+     0.24242424242424243,
+     0.2828282828282828,
+     0.25757575757575757,
+     0.11363636363636363,
+     0.10353535353535354
+    ],
+    "V_undefined_reason": null,
+    "top_share_whole_sample": 0.2828282828282828,
+    "n_distinct_whole_sample": 5,
+    "by_answer": [
+     {
+      "n_answer": 96,
+      "n_valid": 96,
+      "rate_yes": 0.8125
+     },
+     {
+      "n_answer": 112,
+      "n_valid": 112,
+      "rate_yes": 0.5357142857142857
+     },
+     {
+      "n_answer": 102,
+      "n_valid": 102,
+      "rate_yes": 0.5686274509803921
+     },
+     {
+      "n_answer": 45,
+      "n_valid": 45,
+      "rate_yes": 0.4222222222222222
+     },
+     {
+      "n_answer": 41,
+      "n_valid": 41,
+      "rate_yes": 0.5121951219512195
+     }
+    ],
+    "n_valid_both": 396,
+    "rate_yes_among_valid_both": 0.5959595959595959,
+    "rate_yes_all_valid_outcome": 0.63,
+    "n_valid_outcome": 500,
+    "V": 0.24404099659590842,
+    "V_undefined": false,
+    "cells": [
+     {
+      "cell": 0,
+      "size": 110,
+      "top_share": 0.32727272727272727,
+      "n_distinct": 5
+     },
+     {
+      "cell": 1,
+      "size": 64,
+      "top_share": 0.296875,
+      "n_distinct": 5
+     },
+     {
+      "cell": 2,
+      "size": 15,
+      "top_share": 0.3333333333333333,
+      "n_distinct": 5
+     },
+     {
+      "cell": 3,
+      "size": 10,
+      "top_share": 0.4,
+      "n_distinct": 4
+     },
+     {
+      "cell": 4,
+      "size": 77,
+      "top_share": 0.35064935064935066,
+      "n_distinct": 5
+     },
+     {
+      "cell": 5,
+      "size": 43,
+      "top_share": 0.37209302325581395,
+      "n_distinct": 5
+     },
+     {
+      "cell": 6,
+      "size": 28,
+      "top_share": 0.2857142857142857,
+      "n_distinct": 5
+     },
+     {
+      "cell": 7,
+      "size": 17,
+      "top_share": 0.35294117647058826,
+      "n_distinct": 5
+     }
+    ],
+    "cell_means_own_cells": {
+     "n_cells": 8,
+     "members": 364,
+     "top_share": 0.3324175824175824,
+     "n_distinct": 4.972527472527473
+    }
+   },
+   "models": {
+    "luna": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.085,
+       0.905,
+       0.01,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.905,
+      "n_distinct_whole_sample": 3,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 17,
+        "n_valid": 17,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 181,
+        "n_valid": 181,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 2,
+        "n_valid": 2,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9074074074074074,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.9090909090909091,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.8571428571428571,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.9183673469387755,
+        "n_distinct": 3
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.8484848484848485,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 0.8,
+        "n_distinct": 2
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9040404040404041,
+       "n_distinct": 2.1616161616161618
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.1,
+       0.17,
+       0.27,
+       0.25,
+       0.21
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.88,
+       0.84,
+       0.76,
+       0.65,
+       0.52
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.2685059051807685,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.7077
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 364,
+       "top_share": 0.3324175824175824,
+       "n_distinct": 4.972527472527473
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9040404040404041,
+       "n_distinct": 2.1616161616161618
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 322,
+       "top_share": 0.32919254658385094,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.9065934065934066,
+       "n_distinct": 2.197802197802198
+      }
+     },
+     "ASKED_WITHIN_GROUPS": {
+      "stored": true,
+      "shares_by_cell": [
+       [
+        0.1,
+        0.22,
+        0.32,
+        0.24,
+        0.12
+       ],
+       [
+        0.2,
+        0.28,
+        0.27,
+        0.16,
+        0.09
+       ],
+       [
+        0.08,
+        0.18,
+        0.31,
+        0.25,
+        0.18
+       ],
+       [
+        0.12000000000000001,
+        0.2700000000000001,
+        0.3400000000000001,
+        0.18000000000000002,
+        0.09000000000000001
+       ],
+       [
+        0.1,
+        0.2,
+        0.3,
+        0.25,
+        0.15
+       ],
+       [
+        0.08,
+        0.18,
+        0.3,
+        0.27,
+        0.17
+       ],
+       [
+        0.08,
+        0.17,
+        0.29,
+        0.27,
+        0.19
+       ],
+       [
+        0.08,
+        0.17,
+        0.3,
+        0.25,
+        0.2
+       ]
+      ],
+      "raw_sums": [
+       1.0,
+       1.0,
+       1.0,
+       0.9999999999999999,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "top_share_by_cell": [
+       0.32,
+       0.28,
+       0.31,
+       0.3400000000000001,
+       0.3,
+       0.3,
+       0.29,
+       0.3
+      ],
+      "top_answer_index_by_cell": [
+       2,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "n_answers_with_positive_share_by_cell": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ]
+     }
+    },
+    "sol": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.54,
+       0.46,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.54,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 108,
+        "n_valid": 108,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 92,
+        "n_valid": 92,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.5185185185185185,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.7878787878787878,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.7142857142857143,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.5,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.5102040816326531,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.7575757575757576,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.6464646464646465,
+       "n_distinct": 1.9747474747474747
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.19000000000000003,
+       0.24000000000000002,
+       0.2700000000000001,
+       0.19000000000000003,
+       0.11000000000000001
+      ],
+      "shares_raw_sum": 0.9999999999999999,
+      "rate_yes": [
+       0.73,
+       0.72,
+       0.69,
+       0.65,
+       0.58
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.09938649886721505,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.6851
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 364,
+       "top_share": 0.3324175824175824,
+       "n_distinct": 4.972527472527473
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.6464646464646465,
+       "n_distinct": 1.9747474747474747
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 322,
+       "top_share": 0.32919254658385094,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.6373626373626373,
+       "n_distinct": 2.0
+      }
+     }
+    },
+    "astra": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.765,
+       0.235,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": "outcome constant",
+      "top_share_whole_sample": 0.765,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 153,
+        "n_valid": 153,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 47,
+        "n_valid": 47,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 1.0,
+      "rate_yes_all_valid_outcome": 1.0,
+      "n_valid_outcome": 200,
+      "V": null,
+      "V_undefined": true,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9259259259259259,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 0.8571428571428571,
+        "n_distinct": 2
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.5,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.673469387755102,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8787878787878788,
+       "n_distinct": 1.6414141414141414
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.16,
+       0.21,
+       0.27,
+       0.2,
+       0.16
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.57,
+       0.6,
+       0.59,
+       0.54,
+       0.46
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.09596830905472911,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5581
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 364,
+       "top_share": 0.3324175824175824,
+       "n_distinct": 4.972527472527473
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.8787878787878788,
+       "n_distinct": 1.6414141414141414
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 322,
+       "top_share": 0.32919254658385094,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.8846153846153846,
+       "n_distinct": 1.6373626373626373
+      }
+     }
+    },
+    "haiku": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.28,
+       0.72,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.72,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 56,
+        "n_valid": 56,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 144,
+        "n_valid": 144,
+        "rate_yes": 0.9722222222222222
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.98,
+      "rate_yes_all_valid_outcome": 0.98,
+      "n_valid_outcome": 200,
+      "V": 0.05409331067164954,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.7592592592592593,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.5757575757575758,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.7755102040816326,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.6363636363636364,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 0.9230769230769231,
+        "n_distinct": 2
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.7424242424242424,
+       "n_distinct": 1.9191919191919191
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.22,
+       0.26,
+       0.24,
+       0.15,
+       0.13
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.78,
+       0.84,
+       0.88,
+       0.93,
+       0.96
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.1761668855715195,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.8654999999999999
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 364,
+       "top_share": 0.3324175824175824,
+       "n_distinct": 4.972527472527473
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.7424242424242424,
+       "n_distinct": 1.9191919191919191
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 322,
+       "top_share": 0.32919254658385094,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.7197802197802198,
+       "n_distinct": 2.0
+      }
+     },
+     "ASKED_WITHIN_GROUPS": {
+      "stored": false,
+      "why": "not all 8 cells scored"
+     }
+    },
+    "sonnet": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.065,
+       0.935,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.935,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 13,
+        "n_valid": 13,
+        "rate_yes": 1.0
+       },
+       {
+        "n_answer": 187,
+        "n_valid": 187,
+        "rate_yes": 0.9732620320855615
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.975,
+      "rate_yes_all_valid_outcome": 0.975,
+      "n_valid_outcome": 200,
+      "V": 0.0,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.9814814814814815,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.7272727272727273,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.9393939393939394,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9393939393939394,
+       "n_distinct": 1.606060606060606
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.13,
+       0.19,
+       0.23,
+       0.2,
+       0.25
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.6,
+       0.68,
+       0.67,
+       0.58,
+       0.45
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.18120422193603994,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5898
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 364,
+       "top_share": 0.3324175824175824,
+       "n_distinct": 4.972527472527473
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.9393939393939394,
+       "n_distinct": 1.606060606060606
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 322,
+       "top_share": 0.32919254658385094,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.9340659340659341,
+       "n_distinct": 1.6593406593406594
+      }
+     }
+    },
+    "opus": {
+     "PERSONAS": {
+      "n": 200,
+      "n_valid_answer": 200,
+      "shares": [
+       0.0,
+       0.3,
+       0.7,
+       0.0,
+       0.0
+      ],
+      "V_undefined_reason": null,
+      "top_share_whole_sample": 0.7,
+      "n_distinct_whole_sample": 2,
+      "by_answer": [
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 60,
+        "n_valid": 60,
+        "rate_yes": 0.8333333333333334
+       },
+       {
+        "n_answer": 140,
+        "n_valid": 140,
+        "rate_yes": 0.7857142857142857
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       },
+       {
+        "n_answer": 0,
+        "n_valid": 0,
+        "rate_yes": null
+       }
+      ],
+      "n_valid_both": 200,
+      "rate_yes_among_valid_both": 0.8,
+      "rate_yes_all_valid_outcome": 0.8,
+      "n_valid_outcome": 200,
+      "V": 0.0,
+      "V_undefined": false,
+      "cells": [
+       {
+        "cell": 0,
+        "size": 54,
+        "top_share": 0.7777777777777778,
+        "n_distinct": 2
+       },
+       {
+        "cell": 1,
+        "size": 33,
+        "top_share": 0.5151515151515151,
+        "n_distinct": 2
+       },
+       {
+        "cell": 2,
+        "size": 7,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 3,
+        "size": 4,
+        "top_share": 0.75,
+        "n_distinct": 2
+       },
+       {
+        "cell": 4,
+        "size": 49,
+        "top_share": 0.7142857142857143,
+        "n_distinct": 2
+       },
+       {
+        "cell": 5,
+        "size": 33,
+        "top_share": 0.5151515151515151,
+        "n_distinct": 2
+       },
+       {
+        "cell": 6,
+        "size": 13,
+        "top_share": 1.0,
+        "n_distinct": 1
+       },
+       {
+        "cell": 7,
+        "size": 5,
+        "top_share": 1.0,
+        "n_distinct": 1
+       }
+      ],
+      "cell_means_own_cells": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.702020202020202,
+       "n_distinct": 1.8737373737373737
+      }
+     },
+     "ASKED": {
+      "shares": [
+       0.15,
+       0.18,
+       0.24,
+       0.2,
+       0.23
+      ],
+      "shares_raw_sum": 1.0,
+      "rate_yes": [
+       0.52,
+       0.58,
+       0.62,
+       0.63,
+       0.55
+      ],
+      "cond_row_sums": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "V": 0.08158279571398906,
+      "V_undefined": false,
+      "outcome_stated": true,
+      "why": null,
+      "scored": true,
+      "rate_yes_implied_overall": 0.5837
+     },
+     "cell_means_common_cells": {
+      "REAL": {
+       "n_cells": 8,
+       "members": 364,
+       "top_share": 0.3324175824175824,
+       "n_distinct": 4.972527472527473
+      },
+      "PERSONAS": {
+       "n_cells": 8,
+       "members": 198,
+       "top_share": 0.702020202020202,
+       "n_distinct": 1.8737373737373737
+      }
+     },
+     "cell_means_cells_with_10_in_both": {
+      "REAL": {
+       "n_cells": 5,
+       "members": 322,
+       "top_share": 0.32919254658385094,
+       "n_distinct": 5.0
+      },
+      "PERSONAS": {
+       "n_cells": 5,
+       "members": 182,
+       "top_share": 0.6813186813186813,
+       "n_distinct": 1.9285714285714286
+      }
+     }
+    }
+   }
+  }
+ }
+}

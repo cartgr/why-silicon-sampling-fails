@@ -1,0 +1,3133 @@
+{
+ "surveys": {
+  "hps2607": {
+   "problem": "hps2607",
+   "n_T": 1000,
+   "outcomes": {
+    "T1": {
+     "target_id": "FD_SUFF",
+     "scale_type": "ordinal",
+     "event_codes": [
+      3,
+      4
+     ],
+     "event_classes": [
+      2,
+      3
+     ],
+     "event_rule": "ordered, 4 codes: the upper half",
+     "event_rate_T": 0.025210084033613446,
+     "n_valid_T": 952,
+     "predictors": [
+      {
+       "label": "Q23",
+       "item_id": "EH",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.2788828358660302,
+       "n_pairs_T": 938,
+       "valid_T": 0.947
+      },
+      {
+       "label": "Q24",
+       "item_id": "ENERGY",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.3754071353206628,
+       "n_pairs_T": 927,
+       "valid_T": 0.935
+      },
+      {
+       "label": "Q26",
+       "item_id": "ENERGY_BILL",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.23385102114660328,
+       "n_pairs_T": 937,
+       "valid_T": 0.945
+      },
+      {
+       "label": "Q65",
+       "item_id": "MEDSHORT_OTC",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.2757913503168182,
+       "n_pairs_T": 922,
+       "valid_T": 0.928
+      },
+      {
+       "label": "Q92",
+       "item_id": "TP_VEHOWN",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.24833554262435686,
+       "n_pairs_T": 930,
+       "valid_T": 0.939
+      }
+     ],
+     "n_eligible_predictors": 92,
+     "sixth_abs_spearman": 0.22240665850498964
+    },
+    "T2": {
+     "target_id": "EXPENSE_DIFFICULT",
+     "scale_type": "ordinal",
+     "event_codes": [
+      3,
+      4
+     ],
+     "event_classes": [
+      2,
+      3
+     ],
+     "event_rule": "ordered, 4 codes: the upper half",
+     "event_rate_T": 0.13382507903055849,
+     "n_valid_T": 949,
+     "predictors": [
+      {
+       "label": "Q10",
+       "item_id": "WORRY",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.29524591477030704,
+       "n_pairs_T": 932,
+       "valid_T": 0.961
+      },
+      {
+       "label": "Q21",
+       "item_id": "PRICECONCERN",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.2855196492829524,
+       "n_pairs_T": 942,
+       "valid_T": 0.947
+      },
+      {
+       "label": "Q24",
+       "item_id": "ENERGY",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.4459128996804906,
+       "n_pairs_T": 933,
+       "valid_T": 0.935
+      },
+      {
+       "label": "Q26",
+       "item_id": "ENERGY_BILL",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.35437706616874987,
+       "n_pairs_T": 942,
+       "valid_T": 0.945
+      },
+      {
+       "label": "Q27",
+       "item_id": "TEMP_SAFE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+       },
+       "range_rank": 2,
+       "spearman_T": 0.3094109234692151,
+       "n_pairs_T": 937,
+       "valid_T": 0.94
+      }
+     ],
+     "n_eligible_predictors": 92,
+     "sixth_abs_spearman": 0.2766565987999504
+    },
+    "T3": {
+     "target_id": "ANXIOUS",
+     "scale_type": "ordinal",
+     "event_codes": [
+      3,
+      4
+     ],
+     "event_classes": [
+      2,
+      3
+     ],
+     "event_rule": "ordered, 4 codes: the upper half",
+     "event_rate_T": 0.08178053830227744,
+     "n_valid_T": 966,
+     "predictors": [
+      {
+       "label": "Q1",
+       "item_id": "SATISFACTION",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 7,
+        "9": 8,
+        "10": 9,
+        "11": 10
+       },
+       "range_rank": 10,
+       "spearman_T": -0.2926806372666653,
+       "n_pairs_T": 959,
+       "valid_T": 0.988
+      },
+      {
+       "label": "Q10",
+       "item_id": "WORRY",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.46547788702923354,
+       "n_pairs_T": 954,
+       "valid_T": 0.961
+      },
+      {
+       "label": "Q11",
+       "item_id": "INTEREST",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.3703066669593647,
+       "n_pairs_T": 952,
+       "valid_T": 0.961
+      },
+      {
+       "label": "Q12",
+       "item_id": "DOWN",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.4505633788175181,
+       "n_pairs_T": 955,
+       "valid_T": 0.964
+      },
+      {
+       "label": "Q42",
+       "item_id": "TRUST_POLICE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.20739920087126787,
+       "n_pairs_T": 899,
+       "valid_T": 0.908
+      }
+     ],
+     "n_eligible_predictors": 92,
+     "sixth_abs_spearman": 0.19713870055512214
+    },
+    "T4": {
+     "target_id": "SOC_LONELY",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5
+     ],
+     "event_classes": [
+      3,
+      4
+     ],
+     "event_rule": "ordered, 5 codes: the upper half",
+     "event_rate_T": 0.7783505154639175,
+     "n_valid_T": 970,
+     "predictors": [
+      {
+       "label": "Q1",
+       "item_id": "SATISFACTION",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 7,
+        "9": 8,
+        "10": 9,
+        "11": 10
+       },
+       "range_rank": 10,
+       "spearman_T": 0.2888956028069238,
+       "n_pairs_T": 964,
+       "valid_T": 0.988
+      },
+      {
+       "label": "Q10",
+       "item_id": "WORRY",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.30384835904035495,
+       "n_pairs_T": 955,
+       "valid_T": 0.961
+      },
+      {
+       "label": "Q11",
+       "item_id": "INTEREST",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.3843607576253148,
+       "n_pairs_T": 956,
+       "valid_T": 0.961
+      },
+      {
+       "label": "Q12",
+       "item_id": "DOWN",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.38495547851367795,
+       "n_pairs_T": 959,
+       "valid_T": 0.964
+      },
+      {
+       "label": "Q13",
+       "item_id": "SOC_SUPPORT",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.33053891180726513,
+       "n_pairs_T": 960,
+       "valid_T": 0.96
+      }
+     ],
+     "n_eligible_predictors": 92,
+     "sixth_abs_spearman": 0.18344455068227758
+    },
+    "T5": {
+     "target_id": "TRUST_FEDSTAT",
+     "scale_type": "binary",
+     "event_codes": [
+      1
+     ],
+     "event_classes": [
+      0
+     ],
+     "event_rule": "two codes: the first code as listed",
+     "event_rate_T": 0.5487804878048781,
+     "n_valid_T": 902,
+     "predictors": [
+      {
+       "label": "Q43",
+       "item_id": "TRUST_SUPREME",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.30228919462528964,
+       "n_pairs_T": 882,
+       "valid_T": 0.898
+      },
+      {
+       "label": "Q46",
+       "item_id": "TRUST_CRIMJUST",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.3473130675922746,
+       "n_pairs_T": 884,
+       "valid_T": 0.899
+      },
+      {
+       "label": "Q48",
+       "item_id": "TRUST_CENSUS",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.4301126059287991,
+       "n_pairs_T": 879,
+       "valid_T": 0.893
+      },
+      {
+       "label": "Q49",
+       "item_id": "TRUST_STATISTICAL",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.5300911287213022,
+       "n_pairs_T": 879,
+       "valid_T": 0.893
+      },
+      {
+       "label": "Q52",
+       "item_id": "HLTHTRUST_GOV",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.42139589579604747,
+       "n_pairs_T": 882,
+       "valid_T": 0.897
+      }
+     ],
+     "n_eligible_predictors": 92,
+     "sixth_abs_spearman": 0.2680588619375181
+    }
+   },
+   "dropped": {},
+   "n_candidates_ord_bin": 92,
+   "n_candidates_valid80": 92
+  },
+  "nhis2025": {
+   "problem": "nhis2025",
+   "n_T": 1000,
+   "outcomes": {
+    "T1": {
+     "target_id": "SHTFLU12M_A",
+     "scale_type": "binary",
+     "event_codes": [
+      1
+     ],
+     "event_classes": [
+      0
+     ],
+     "event_rule": "two codes: the first code as listed",
+     "event_rate_T": 0.45951417004048584,
+     "n_valid_T": 988,
+     "predictors": [
+      {
+       "label": "Q54",
+       "item_id": "RX12M_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.2566760917011011,
+       "n_pairs_T": 986,
+       "valid_T": 0.991
+      },
+      {
+       "label": "Q58",
+       "item_id": "SHTCVD192_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.5219449310181546,
+       "n_pairs_T": 984,
+       "valid_T": 0.986
+      },
+      {
+       "label": "Q59",
+       "item_id": "SHTPNUEV_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.3665035150447191,
+       "n_pairs_T": 964,
+       "valid_T": 0.967
+      },
+      {
+       "label": "Q60",
+       "item_id": "EYEEX12M_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.24863118843399754,
+       "n_pairs_T": 986,
+       "valid_T": 0.99
+      },
+      {
+       "label": "Q101",
+       "item_id": "EMPLASTWK_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.21575271173585397,
+       "n_pairs_T": 972,
+       "valid_T": 0.976
+      }
+     ],
+     "n_eligible_predictors": 104,
+     "sixth_abs_spearman": 0.20407585695556482
+    },
+    "T2": {
+     "target_id": "VIRAPP12M_A",
+     "scale_type": "binary",
+     "event_codes": [
+      1
+     ],
+     "event_classes": [
+      0
+     ],
+     "event_rule": "two codes: the first code as listed",
+     "event_rate_T": 0.26814516129032256,
+     "n_valid_T": 992,
+     "predictors": [
+      {
+       "label": "Q54",
+       "item_id": "RX12M_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.20468680898867223,
+       "n_pairs_T": 989,
+       "valid_T": 0.991
+      },
+      {
+       "label": "Q64",
+       "item_id": "ANXMED_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.1642469820281162,
+       "n_pairs_T": 986,
+       "valid_T": 0.988
+      },
+      {
+       "label": "Q67",
+       "item_id": "MHTHRPY_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.2550889873467414,
+       "n_pairs_T": 985,
+       "valid_T": 0.987
+      },
+      {
+       "label": "Q73",
+       "item_id": "PHQ84_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.18118723031498393,
+       "n_pairs_T": 979,
+       "valid_T": 0.981
+      },
+      {
+       "label": "Q81",
+       "item_id": "GAD74_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.17719851322129052,
+       "n_pairs_T": 976,
+       "valid_T": 0.978
+      }
+     ],
+     "n_eligible_predictors": 104,
+     "sixth_abs_spearman": 0.15663357950992995
+    },
+    "T3": {
+     "target_id": "LSATIS4_A",
+     "scale_type": "ordinal",
+     "event_codes": [
+      3,
+      4
+     ],
+     "event_classes": [
+      2,
+      3
+     ],
+     "event_rule": "ordered, 4 codes: the upper half",
+     "event_rate_T": 0.043043043043043044,
+     "n_valid_T": 999,
+     "predictors": [
+      {
+       "label": "Q18",
+       "item_id": "WPHQOL_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.27298551309850994,
+       "n_pairs_T": 999,
+       "valid_T": 1.0
+      },
+      {
+       "label": "Q38",
+       "item_id": "SOCSCLPAR_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.2683810258074338,
+       "n_pairs_T": 998,
+       "valid_T": 0.999
+      },
+      {
+       "label": "Q39",
+       "item_id": "SOCWRKLIM_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.25907213198930357,
+       "n_pairs_T": 999,
+       "valid_T": 1.0
+      },
+      {
+       "label": "Q71",
+       "item_id": "PHQ82_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.27236504039192005,
+       "n_pairs_T": 979,
+       "valid_T": 0.98
+      },
+      {
+       "label": "Q77",
+       "item_id": "PHQ88_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.2510098530239322,
+       "n_pairs_T": 979,
+       "valid_T": 0.98
+      }
+     ],
+     "n_eligible_predictors": 104,
+     "sixth_abs_spearman": 0.24490115937314172
+    },
+    "T4": {
+     "target_id": "DENDL12M_A",
+     "scale_type": "binary",
+     "event_codes": [
+      1
+     ],
+     "event_classes": [
+      0
+     ],
+     "event_rule": "two codes: the first code as listed",
+     "event_rate_T": 0.18775100401606426,
+     "n_valid_T": 996,
+     "predictors": [
+      {
+       "label": "Q44",
+       "item_id": "PAYWORRY_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+       },
+       "range_rank": 2,
+       "spearman_T": -0.3853683701314756,
+       "n_pairs_T": 996,
+       "valid_T": 0.997
+      },
+      {
+       "label": "Q47",
+       "item_id": "DENNG12M_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.7010732350928985,
+       "n_pairs_T": 996,
+       "valid_T": 0.996
+      },
+      {
+       "label": "Q51",
+       "item_id": "MEDDL12M_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.37141954169904745,
+       "n_pairs_T": 995,
+       "valid_T": 0.995
+      },
+      {
+       "label": "Q52",
+       "item_id": "MEDNG12M_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.32574220797691594,
+       "n_pairs_T": 994,
+       "valid_T": 0.994
+      },
+      {
+       "label": "Q69",
+       "item_id": "MHTHND_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.2312457887272103,
+       "n_pairs_T": 989,
+       "valid_T": 0.989
+      }
+     ],
+     "n_eligible_predictors": 104,
+     "sixth_abs_spearman": 0.18381863784490426
+    },
+    "T5": {
+     "target_id": "PHSTAT_A",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5
+     ],
+     "event_classes": [
+      3,
+      4
+     ],
+     "event_rule": "ordered, 5 codes: the upper half",
+     "event_rate_T": 0.164,
+     "n_valid_T": 1000,
+     "predictors": [
+      {
+       "label": "Q18",
+       "item_id": "WPHQOL_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.36483219541635226,
+       "n_pairs_T": 1000,
+       "valid_T": 1.0
+      },
+      {
+       "label": "Q21",
+       "item_id": "WPHPHYSA_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.39510413608960154,
+       "n_pairs_T": 999,
+       "valid_T": 0.999
+      },
+      {
+       "label": "Q25",
+       "item_id": "WPHMANGH_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.35490140162077666,
+       "n_pairs_T": 1000,
+       "valid_T": 1.0
+      },
+      {
+       "label": "Q30",
+       "item_id": "DIFF_A",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.43076835963402266,
+       "n_pairs_T": 999,
+       "valid_T": 0.999
+      },
+      {
+       "label": "Q39",
+       "item_id": "SOCWRKLIM_A",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.3613764730230637,
+       "n_pairs_T": 1000,
+       "valid_T": 1.0
+      }
+     ],
+     "n_eligible_predictors": 104,
+     "sixth_abs_spearman": 0.32056957915328205
+    }
+   },
+   "dropped": {},
+   "n_candidates_ord_bin": 104,
+   "n_candidates_valid80": 104
+  },
+  "hps2609": {
+   "problem": "hps2609",
+   "n_T": 1000,
+   "outcomes": {
+    "T1": {
+     "target_id": "SUICIDE",
+     "scale_type": "binary",
+     "event_codes": [
+      1
+     ],
+     "event_classes": [
+      0
+     ],
+     "event_rule": "two codes: the first code as listed",
+     "event_rate_T": 0.027303754266211604,
+     "n_valid_T": 879,
+     "predictors": [
+      {
+       "label": "Q6",
+       "item_id": "INTEREST",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.24175237958660037,
+       "n_pairs_T": 869,
+       "valid_T": 0.947
+      },
+      {
+       "label": "Q7",
+       "item_id": "DOWN",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.2612863365432642,
+       "n_pairs_T": 871,
+       "valid_T": 0.951
+      },
+      {
+       "label": "Q25",
+       "item_id": "ATTEMPT_SUICIDE",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.2013920724838614,
+       "n_pairs_T": 866,
+       "valid_T": 0.87
+      },
+      {
+       "label": "Q26",
+       "item_id": "HURTSELF",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.32517373683516376,
+       "n_pairs_T": 871,
+       "valid_T": 0.875
+      },
+      {
+       "label": "Q64",
+       "item_id": "HOT_OTHER",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.13426291906737736,
+       "n_pairs_T": 836,
+       "valid_T": 0.865
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.1291806493720545
+    },
+    "T2": {
+     "target_id": "AIPER_HEALTHINFO",
+     "scale_type": "binary",
+     "event_codes": [
+      1
+     ],
+     "event_classes": [
+      0
+     ],
+     "event_rule": "two codes: the first code as listed",
+     "event_rate_T": 0.22152560083594566,
+     "n_valid_T": 957,
+     "predictors": [
+      {
+       "label": "Q24",
+       "item_id": "HLTHTRUST_AI",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.3214268926535568,
+       "n_pairs_T": 867,
+       "valid_T": 0.878
+      },
+      {
+       "label": "Q27",
+       "item_id": "AIPER_NONE",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.3772027030584893,
+       "n_pairs_T": 957,
+       "valid_T": 0.957
+      },
+      {
+       "label": "Q28",
+       "item_id": "AIPER_INFO",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.4208041282843795,
+       "n_pairs_T": 957,
+       "valid_T": 0.957
+      },
+      {
+       "label": "Q29",
+       "item_id": "AIPER_BRAINSTORM",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.3285668257002617,
+       "n_pairs_T": 957,
+       "valid_T": 0.957
+      },
+      {
+       "label": "Q37",
+       "item_id": "AIPER_FINANCES",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.32176192806993137,
+       "n_pairs_T": 957,
+       "valid_T": 0.957
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.31711704804158813
+    },
+    "T3": {
+     "target_id": "COOLSHELTER",
+     "scale_type": "nominal",
+     "event_codes": [
+      3
+     ],
+     "event_classes": [
+      2
+     ],
+     "event_rule": "unordered, 3 codes: the most common code among T",
+     "event_rate_T": 0.5557986870897156,
+     "n_valid_T": 914,
+     "predictors": [
+      {
+       "label": "Q5",
+       "item_id": "UNDERSTAND",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.11977123311400152,
+       "n_pairs_T": 908,
+       "valid_T": 0.959
+      },
+      {
+       "label": "Q9",
+       "item_id": "HSE_TEMP",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.1084181378619518,
+       "n_pairs_T": 907,
+       "valid_T": 0.913
+      },
+      {
+       "label": "Q10",
+       "item_id": "TEMP_SAFE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+       },
+       "range_rank": 2,
+       "spearman_T": -0.21247065634087808,
+       "n_pairs_T": 911,
+       "valid_T": 0.917
+      },
+      {
+       "label": "Q12",
+       "item_id": "MOVIES",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.11087210402314095,
+       "n_pairs_T": 892,
+       "valid_T": 0.896
+      },
+      {
+       "label": "Q50",
+       "item_id": "COOL_CENTRAL",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.13929493826475,
+       "n_pairs_T": 913,
+       "valid_T": 0.919
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.09808957266815187
+    },
+    "T4": {
+     "target_id": "DRIVE_AUTOVEH",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5
+     ],
+     "event_classes": [
+      3,
+      4
+     ],
+     "event_rule": "ordered, 5 codes: the upper half",
+     "event_rate_T": 0.33074361820199777,
+     "n_valid_T": 901,
+     "predictors": [
+      {
+       "label": "Q8",
+       "item_id": "SOC_RELSERVICES",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.1255621463466298,
+       "n_pairs_T": 895,
+       "valid_T": 0.935
+      },
+      {
+       "label": "Q10",
+       "item_id": "TEMP_SAFE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+       },
+       "range_rank": 2,
+       "spearman_T": -0.11646787810336033,
+       "n_pairs_T": 897,
+       "valid_T": 0.917
+      },
+      {
+       "label": "Q27",
+       "item_id": "AIPER_NONE",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.11260729923896448,
+       "n_pairs_T": 887,
+       "valid_T": 0.957
+      },
+      {
+       "label": "Q29",
+       "item_id": "AIPER_BRAINSTORM",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.12454914702739446,
+       "n_pairs_T": 887,
+       "valid_T": 0.957
+      },
+      {
+       "label": "Q50",
+       "item_id": "COOL_CENTRAL",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.135153088577787,
+       "n_pairs_T": 899,
+       "valid_T": 0.919
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.10553182794238737
+    },
+    "T5": {
+     "target_id": "DIET_DAIRY",
+     "scale_type": "nominal",
+     "event_codes": [
+      2
+     ],
+     "event_classes": [
+      1
+     ],
+     "event_rule": "unordered, 5 codes: the most common code among T",
+     "event_rate_T": 0.49330357142857145,
+     "n_valid_T": 896,
+     "predictors": [
+      {
+       "label": "Q10",
+       "item_id": "TEMP_SAFE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+       },
+       "range_rank": 2,
+       "spearman_T": -0.11570800306716458,
+       "n_pairs_T": 892,
+       "valid_T": 0.917
+      },
+      {
+       "label": "Q23",
+       "item_id": "HLTHTRUST_SCI",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.12282452808834839,
+       "n_pairs_T": 874,
+       "valid_T": 0.881
+      },
+      {
+       "label": "Q41",
+       "item_id": "HLTHINS_MEDICAID",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.10943988217027481,
+       "n_pairs_T": 887,
+       "valid_T": 0.946
+      },
+      {
+       "label": "Q66",
+       "item_id": "TP_BUS",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.14708636112880086,
+       "n_pairs_T": 894,
+       "valid_T": 0.905
+      },
+      {
+       "label": "Q67",
+       "item_id": "TP_RAIL",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.1521582136060633,
+       "n_pairs_T": 894,
+       "valid_T": 0.905
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.10730435629583768
+    },
+    "T6": {
+     "target_id": "HLTHTRUST_DR",
+     "scale_type": "ordinal",
+     "event_codes": [
+      3,
+      4
+     ],
+     "event_classes": [
+      2,
+      3
+     ],
+     "event_rule": "ordered, 4 codes: the upper half",
+     "event_rate_T": 0.21171171171171171,
+     "n_valid_T": 888,
+     "predictors": [
+      {
+       "label": "Q18",
+       "item_id": "TRUST_SCHOOLS",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.26196783289518033,
+       "n_pairs_T": 870,
+       "valid_T": 0.877
+      },
+      {
+       "label": "Q20",
+       "item_id": "TRUST_CENSUS",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.2713918462440516,
+       "n_pairs_T": 873,
+       "valid_T": 0.878
+      },
+      {
+       "label": "Q21",
+       "item_id": "TRUST_STATISTICAL",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.2786780218738951,
+       "n_pairs_T": 873,
+       "valid_T": 0.878
+      },
+      {
+       "label": "Q22",
+       "item_id": "HLTHTRUST_GOV",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.28191610691744673,
+       "n_pairs_T": 882,
+       "valid_T": 0.886
+      },
+      {
+       "label": "Q23",
+       "item_id": "HLTHTRUST_SCI",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.4487089292431726,
+       "n_pairs_T": 876,
+       "valid_T": 0.881
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.2298609301334841
+    },
+    "T7": {
+     "target_id": "FD_SUFF",
+     "scale_type": "ordinal",
+     "event_codes": [
+      3,
+      4
+     ],
+     "event_classes": [
+      2,
+      3
+     ],
+     "event_rule": "ordered, 4 codes: the upper half",
+     "event_rate_T": 0.03354978354978355,
+     "n_valid_T": 924,
+     "predictors": [
+      {
+       "label": "Q7",
+       "item_id": "DOWN",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.19077313658209255,
+       "n_pairs_T": 917,
+       "valid_T": 0.951
+      },
+      {
+       "label": "Q10",
+       "item_id": "TEMP_SAFE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+       },
+       "range_rank": 2,
+       "spearman_T": 0.24215533142630813,
+       "n_pairs_T": 912,
+       "valid_T": 0.917
+      },
+      {
+       "label": "Q17",
+       "item_id": "TRUST_POLICE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.1734156989599177,
+       "n_pairs_T": 872,
+       "valid_T": 0.877
+      },
+      {
+       "label": "Q25",
+       "item_id": "ATTEMPT_SUICIDE",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.18599899137586892,
+       "n_pairs_T": 863,
+       "valid_T": 0.87
+      },
+      {
+       "label": "Q49",
+       "item_id": "FDBEN_NONE",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.17832769687392247,
+       "n_pairs_T": 913,
+       "valid_T": 0.918
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.15404695305236302
+    },
+    "T8": {
+     "target_id": "EXPENSE_DIFFICULT",
+     "scale_type": "ordinal",
+     "event_codes": [
+      3,
+      4
+     ],
+     "event_classes": [
+      2,
+      3
+     ],
+     "event_rule": "ordered, 4 codes: the upper half",
+     "event_rate_T": 0.15560391730141457,
+     "n_valid_T": 919,
+     "predictors": [
+      {
+       "label": "Q6",
+       "item_id": "INTEREST",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.23625795685047235,
+       "n_pairs_T": 910,
+       "valid_T": 0.947
+      },
+      {
+       "label": "Q7",
+       "item_id": "DOWN",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.27009661916214056,
+       "n_pairs_T": 913,
+       "valid_T": 0.951
+      },
+      {
+       "label": "Q10",
+       "item_id": "TEMP_SAFE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+       },
+       "range_rank": 2,
+       "spearman_T": 0.28581124704850885,
+       "n_pairs_T": 909,
+       "valid_T": 0.917
+      },
+      {
+       "label": "Q49",
+       "item_id": "FDBEN_NONE",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.2345333336853547,
+       "n_pairs_T": 910,
+       "valid_T": 0.918
+      },
+      {
+       "label": "Q62",
+       "item_id": "HOT_NOAPPLIANCE",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": 0.22085303091658723,
+       "n_pairs_T": 860,
+       "valid_T": 0.865
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.20194078076227767
+    },
+    "T9": {
+     "target_id": "ANXIOUS",
+     "scale_type": "ordinal",
+     "event_codes": [
+      3,
+      4
+     ],
+     "event_classes": [
+      2,
+      3
+     ],
+     "event_rule": "ordered, 4 codes: the upper half",
+     "event_rate_T": 0.0970464135021097,
+     "n_valid_T": 948,
+     "predictors": [
+      {
+       "label": "Q1",
+       "item_id": "AI_OPTOUT",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+       },
+       "range_rank": 2,
+       "spearman_T": -0.1378817312432319,
+       "n_pairs_T": 941,
+       "valid_T": 0.96
+      },
+      {
+       "label": "Q2",
+       "item_id": "AI_JOBSEARCH",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.1325166216140351,
+       "n_pairs_T": 933,
+       "valid_T": 0.953
+      },
+      {
+       "label": "Q6",
+       "item_id": "INTEREST",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.4315983504150564,
+       "n_pairs_T": 941,
+       "valid_T": 0.947
+      },
+      {
+       "label": "Q7",
+       "item_id": "DOWN",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": 0.48728482992198274,
+       "n_pairs_T": 944,
+       "valid_T": 0.951
+      },
+      {
+       "label": "Q26",
+       "item_id": "HURTSELF",
+       "scale_type": "binary",
+       "codes_ascending": [
+        1,
+        2
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.1631563128844933,
+       "n_pairs_T": 865,
+       "valid_T": 0.875
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.13016887323116913
+    },
+    "T10": {
+     "target_id": "SOC_LONELY",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5
+     ],
+     "event_classes": [
+      3,
+      4
+     ],
+     "event_rule": "ordered, 5 codes: the upper half",
+     "event_rate_T": 0.7555555555555555,
+     "n_valid_T": 945,
+     "predictors": [
+      {
+       "label": "Q4",
+       "item_id": "SELFCARE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.17751918916766346,
+       "n_pairs_T": 936,
+       "valid_T": 0.955
+      },
+      {
+       "label": "Q6",
+       "item_id": "INTEREST",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.3777685165872106,
+       "n_pairs_T": 936,
+       "valid_T": 0.947
+      },
+      {
+       "label": "Q7",
+       "item_id": "DOWN",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.43932460912356797,
+       "n_pairs_T": 939,
+       "valid_T": 0.951
+      },
+      {
+       "label": "Q17",
+       "item_id": "TRUST_POLICE",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.15829759177354108,
+       "n_pairs_T": 869,
+       "valid_T": 0.877
+      },
+      {
+       "label": "Q57",
+       "item_id": "HOT_PUBFACILITY",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.1401828971296398,
+       "n_pairs_T": 858,
+       "valid_T": 0.865
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.13528622593800554
+    },
+    "T11": {
+     "target_id": "TRUST_FEDSTAT",
+     "scale_type": "binary",
+     "event_codes": [
+      1
+     ],
+     "event_classes": [
+      0
+     ],
+     "event_rule": "two codes: the first code as listed",
+     "event_rate_T": 0.5615819209039548,
+     "n_valid_T": 885,
+     "predictors": [
+      {
+       "label": "Q19",
+       "item_id": "TRUST_CRIMJUST",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.3284974615914014,
+       "n_pairs_T": 877,
+       "valid_T": 0.885
+      },
+      {
+       "label": "Q20",
+       "item_id": "TRUST_CENSUS",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.43121137343567717,
+       "n_pairs_T": 868,
+       "valid_T": 0.878
+      },
+      {
+       "label": "Q21",
+       "item_id": "TRUST_STATISTICAL",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.5391650180077153,
+       "n_pairs_T": 869,
+       "valid_T": 0.878
+      },
+      {
+       "label": "Q22",
+       "item_id": "HLTHTRUST_GOV",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.39782229335430913,
+       "n_pairs_T": 875,
+       "valid_T": 0.886
+      },
+      {
+       "label": "Q24",
+       "item_id": "HLTHTRUST_AI",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "range_rank": 3,
+       "spearman_T": -0.23784644881068887,
+       "n_pairs_T": 868,
+       "valid_T": 0.878
+      }
+     ],
+     "n_eligible_predictors": 63,
+     "sixth_abs_spearman": 0.21838787980959926
+    }
+   },
+   "dropped": {},
+   "n_candidates_ord_bin": 64,
+   "n_candidates_valid80": 64
+  },
+  "dach_ai2026": {
+   "problem": "dach_ai2026",
+   "n_T": 1000,
+   "outcomes": {
+    "T1": {
+     "target_id": "B9_nutzung",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5,
+      6
+     ],
+     "event_classes": [
+      3,
+      4,
+      5
+     ],
+     "event_rule": "ordered, 6 codes: the upper half",
+     "event_rate_T": 0.3697394789579158,
+     "n_valid_T": 998,
+     "predictors": [
+      {
+       "label": "Q21",
+       "item_id": "C14_trust_komplex",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.36457265631985897,
+       "n_pairs_T": 996,
+       "valid_T": 0.996
+      },
+      {
+       "label": "Q22",
+       "item_id": "C15_trust_zuverlaessig",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.37333628857023715,
+       "n_pairs_T": 996,
+       "valid_T": 0.996
+      },
+      {
+       "label": "Q40",
+       "item_id": "F30_over_denkabkuerzung",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.4549670194823234,
+       "n_pairs_T": 994,
+       "valid_T": 0.994
+      },
+      {
+       "label": "Q41",
+       "item_id": "F31_over_vollstaendig",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.5024945369379434,
+       "n_pairs_T": 993,
+       "valid_T": 0.993
+      },
+      {
+       "label": "Q43",
+       "item_id": "F33_over_unverzichtbar",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.58286160672686,
+       "n_pairs_T": 992,
+       "valid_T": 0.992
+      }
+     ],
+     "n_eligible_predictors": 45,
+     "sixth_abs_spearman": 0.3487039360865096
+    },
+    "T2": {
+     "target_id": "C12_trust_general",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5
+     ],
+     "event_classes": [
+      3,
+      4
+     ],
+     "event_rule": "ordered, 5 codes: the upper half",
+     "event_rate_T": 0.19090909090909092,
+     "n_valid_T": 990,
+     "predictors": [
+      {
+       "label": "Q20",
+       "item_id": "C13_trust_fachlich",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.47093803242306304,
+       "n_pairs_T": 989,
+       "valid_T": 0.996
+      },
+      {
+       "label": "Q21",
+       "item_id": "C14_trust_komplex",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.38509789036155023,
+       "n_pairs_T": 989,
+       "valid_T": 0.996
+      },
+      {
+       "label": "Q22",
+       "item_id": "C15_trust_zuverlaessig",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.39024261308893615,
+       "n_pairs_T": 989,
+       "valid_T": 0.996
+      },
+      {
+       "label": "Q23",
+       "item_id": "C16_trust_fehler",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.3255607934269765,
+       "n_pairs_T": 987,
+       "valid_T": 0.994
+      },
+      {
+       "label": "Q41",
+       "item_id": "F31_over_vollstaendig",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.33358758680131234,
+       "n_pairs_T": 985,
+       "valid_T": 0.993
+      }
+     ],
+     "n_eligible_predictors": 45,
+     "sixth_abs_spearman": 0.2783536789220347
+    },
+    "T3": {
+     "target_id": "D20_pruef_ungeprueft",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5
+     ],
+     "event_classes": [
+      3,
+      4
+     ],
+     "event_rule": "ordered, 5 codes: the upper half",
+     "event_rate_T": 0.18642350557244175,
+     "n_valid_T": 987,
+     "predictors": [
+      {
+       "label": "Q20",
+       "item_id": "C13_trust_fachlich",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.27057803692590643,
+       "n_pairs_T": 986,
+       "valid_T": 0.996
+      },
+      {
+       "label": "Q24",
+       "item_id": "D17_pruef_quellen",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.35402203202669147,
+       "n_pairs_T": 983,
+       "valid_T": 0.984
+      },
+      {
+       "label": "Q25",
+       "item_id": "D18_pruef_original",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.3108917132039694,
+       "n_pairs_T": 982,
+       "valid_T": 0.983
+      },
+      {
+       "label": "Q26",
+       "item_id": "D19_pruef_vergleich",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.3197339473904905,
+       "n_pairs_T": 981,
+       "valid_T": 0.982
+      },
+      {
+       "label": "Q27",
+       "item_id": "D21_pm_originalquelle",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.3314159873751848,
+       "n_pairs_T": 980,
+       "valid_T": 0.981
+      }
+     ],
+     "n_eligible_predictors": 45,
+     "sixth_abs_spearman": 0.2353090960600392
+    },
+    "T4": {
+     "target_id": "E27_persuade_meinungswechsel",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5
+     ],
+     "event_classes": [
+      3,
+      4
+     ],
+     "event_rule": "ordered, 5 codes: the upper half",
+     "event_rate_T": 0.2216599190283401,
+     "n_valid_T": 988,
+     "predictors": [
+      {
+       "label": "Q24",
+       "item_id": "D17_pruef_quellen",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.17463300122126335,
+       "n_pairs_T": 976,
+       "valid_T": 0.984
+      },
+      {
+       "label": "Q36",
+       "item_id": "E24_persuade_ueberzeugend",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.18469439173765786,
+       "n_pairs_T": 983,
+       "valid_T": 0.991
+      },
+      {
+       "label": "Q40",
+       "item_id": "F30_over_denkabkuerzung",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.23395130520287125,
+       "n_pairs_T": 985,
+       "valid_T": 0.994
+      },
+      {
+       "label": "Q41",
+       "item_id": "F31_over_vollstaendig",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.19109446872565017,
+       "n_pairs_T": 984,
+       "valid_T": 0.993
+      },
+      {
+       "label": "Q43",
+       "item_id": "F33_over_unverzichtbar",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": 0.1813614277039427,
+       "n_pairs_T": 983,
+       "valid_T": 0.992
+      }
+     ],
+     "n_eligible_predictors": 45,
+     "sixth_abs_spearman": 0.16644755049785218
+    },
+    "T5": {
+     "target_id": "F29_copypaste",
+     "scale_type": "ordinal",
+     "event_codes": [
+      4,
+      5
+     ],
+     "event_classes": [
+      3,
+      4
+     ],
+     "event_rule": "ordered, 5 codes: the upper half",
+     "event_rate_T": 0.6422110552763819,
+     "n_valid_T": 995,
+     "predictors": [
+      {
+       "label": "Q16",
+       "item_id": "B10_task_textgenerierung",
+       "scale_type": "binary",
+       "codes_ascending": [
+        0,
+        1
+       ],
+       "rank_of_code": {
+        "0": 0,
+        "1": 1
+       },
+       "range_rank": 1,
+       "spearman_T": -0.3055891793143473,
+       "n_pairs_T": 956,
+       "valid_T": 0.958
+      },
+      {
+       "label": "Q21",
+       "item_id": "C14_trust_komplex",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.2534765470508967,
+       "n_pairs_T": 993,
+       "valid_T": 0.996
+      },
+      {
+       "label": "Q40",
+       "item_id": "F30_over_denkabkuerzung",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.3112800506980722,
+       "n_pairs_T": 994,
+       "valid_T": 0.994
+      },
+      {
+       "label": "Q41",
+       "item_id": "F31_over_vollstaendig",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.4732286928237086,
+       "n_pairs_T": 993,
+       "valid_T": 0.993
+      },
+      {
+       "label": "Q43",
+       "item_id": "F33_over_unverzichtbar",
+       "scale_type": "ordinal",
+       "codes_ascending": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "rank_of_code": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+       },
+       "range_rank": 4,
+       "spearman_T": -0.3496836494138216,
+       "n_pairs_T": 992,
+       "valid_T": 0.992
+      }
+     ],
+     "n_eligible_predictors": 45,
+     "sixth_abs_spearman": 0.25066773379055096
+    }
+   },
+   "dropped": {},
+   "n_candidates_ord_bin": 45,
+   "n_candidates_valid80": 45
+  }
+ },
+ "n_outcomes": 26
+}

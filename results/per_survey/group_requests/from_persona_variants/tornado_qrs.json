@@ -1,0 +1,15 @@
+{
+ "survey": "tornado_qrs",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 645,
+   "n_pairs": 1025,
+   "people_fully_parsed": 120
+  },
+  "haiku": {
+   "n_pairs_defined": 860,
+   "n_pairs": 1025,
+   "people_fully_parsed": 200
+  }
+ }
+}

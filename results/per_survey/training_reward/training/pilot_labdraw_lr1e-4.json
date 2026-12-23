@@ -1,0 +1,35 @@
+{
+ "data": "labdraw",
+ "seed": 0,
+ "lr": 0.0001,
+ "steps": 300,
+ "pilot": true,
+ "validation": {
+  "0": {
+   "loss": 2.093264623641968,
+   "n": 500,
+   "objective": "log loss per response token",
+   "first_response_token_top1": 0.432,
+   "log_loss_per_example": 2.093264623641968,
+   "mean_probability_of_response": 0.316250860452652
+  },
+  "300": {
+   "loss": 1.044265097618103,
+   "n": 500,
+   "objective": "log loss per response token",
+   "first_response_token_top1": 0.608,
+   "log_loss_per_example": 1.044265097618103,
+   "mean_probability_of_response": 0.4864312341213226
+  }
+ },
+ "check": {},
+ "train_loss_by_100": [
+  1.4510723188519479,
+  1.1257179406285287,
+  1.0825197150558232
+ ],
+ "n_train_examples": 64000,
+ "seconds": 91.72668695449829,
+ "train_seconds": 82.9299168586731,
+ "gpu": "NVIDIA H200"
+}

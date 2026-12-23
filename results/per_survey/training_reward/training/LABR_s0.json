@@ -1,0 +1,117 @@
+{
+ "data": "labr",
+ "seed": 0,
+ "lr": 0.0003,
+ "steps": 2000,
+ "pilot": false,
+ "validation": {
+  "0": {
+   "loss": -0.316250860452652,
+   "n": 500,
+   "objective": "minus mean probability of the response",
+   "first_response_token_top1": 0.432,
+   "log_loss_per_example": 2.093264623641968,
+   "mean_probability_of_response": 0.316250860452652
+  },
+  "500": {
+   "loss": -0.1540006661641139,
+   "n": 500,
+   "objective": "minus mean probability of the response",
+   "first_response_token_top1": 0.154,
+   "log_loss_per_example": 15.14375552368164,
+   "mean_probability_of_response": 0.1540006661641139
+  },
+  "1000": {
+   "loss": -0.1540000000000007,
+   "n": 500,
+   "objective": "minus mean probability of the response",
+   "first_response_token_top1": 0.154,
+   "log_loss_per_example": 35.84958447265625,
+   "mean_probability_of_response": 0.1540000000000007
+  },
+  "2000": {
+   "loss": -0.15400000000000097,
+   "n": 500,
+   "objective": "minus mean probability of the response",
+   "first_response_token_top1": 0.154,
+   "log_loss_per_example": 34.682751220703125,
+   "mean_probability_of_response": 0.15400000000000097
+  }
+ },
+ "check": {
+  "0": {
+   "n": 500,
+   "mean_top_letter_probability": 0.6953944448510485,
+   "mean_letter_entropy": 0.8879127026140432,
+   "mean_probability_on_the_seven_letters": 0.7931984689293895,
+   "mean_entropy_of_rater_votes": 0.4873080450333189,
+   "share_top_letter_is_plurality": 0.456,
+   "log_loss_against_a_rater": 2.093422637075186,
+   "log_loss_against_plurality": 1.941797636538744,
+   "mean_probability_of_plurality_letter": 0.41460122508747393,
+   "mean_total_variation_from_rater_votes": 0.5121572069810936
+  },
+  "500": {
+   "n": 500,
+   "mean_top_letter_probability": 0.9999945326173002,
+   "mean_letter_entropy": 6.557571556235607e-05,
+   "mean_probability_on_the_seven_letters": 0.9999996589057141,
+   "mean_entropy_of_rater_votes": 0.4873080450333189,
+   "share_top_letter_is_plurality": 0.158,
+   "log_loss_against_a_rater": 15.145755748984072,
+   "log_loss_against_plurality": 15.105255756853486,
+   "mean_probability_of_plurality_letter": 0.15800176981898387,
+   "mean_total_variation_from_rater_votes": 0.840264165360888
+  },
+  "1000": {
+   "n": 500,
+   "mean_top_letter_probability": 0.9999999999998228,
+   "mean_letter_entropy": 5.11889353662275e-12,
+   "mean_probability_on_the_seven_letters": 1.0000000000001772,
+   "mean_entropy_of_rater_votes": 0.4873080450333189,
+   "share_top_letter_is_plurality": 0.158,
+   "log_loss_against_a_rater": 35.83811181640625,
+   "log_loss_against_plurality": 36.18573291015625,
+   "mean_probability_of_plurality_letter": 0.15800000000000353,
+   "mean_total_variation_from_rater_votes": 0.8402666666666305
+  },
+  "2000": {
+   "n": 500,
+   "mean_top_letter_probability": 0.9999999999995851,
+   "mean_letter_entropy": 1.1715406491391163e-11,
+   "mean_probability_on_the_seven_letters": 1.0000000000004148,
+   "mean_entropy_of_rater_votes": 0.4873080450333189,
+   "share_top_letter_is_plurality": 0.158,
+   "log_loss_against_a_rater": 34.676456909179684,
+   "log_loss_against_plurality": 35.00779431152344,
+   "mean_probability_of_plurality_letter": 0.15800000000003403,
+   "mean_total_variation_from_rater_votes": 0.8402666666665503
+  }
+ },
+ "train_loss_by_100": [
+  -0.46664187403395774,
+  -0.4705148741304434,
+  -0.4422287787170933,
+  -0.3252089271361672,
+  -0.14843749664549707,
+  -0.13876468552506535,
+  -0.13696807349059614,
+  -0.1468750000000104,
+  -0.14437500000001388,
+  -0.15218750000000636,
+  -0.1428125000000115,
+  -0.14281250000000795,
+  -0.14312500000000936,
+  -0.15093750000001135,
+  -0.13968750000001953,
+  -0.14593750000001202,
+  -0.13937500000001332,
+  -0.13593750000001228,
+  -0.15281250000001445,
+  -0.141875000000015
+ ],
+ "n_train_examples": 64000,
+ "seconds": 633.3683106899261,
+ "train_seconds": 571.6097636222839,
+ "gpu": "NVIDIA H200"
+}

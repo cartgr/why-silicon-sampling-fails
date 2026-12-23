@@ -1,0 +1,1218 @@
+{
+ "ha": {
+  "state": {
+   "ces2024": {
+    "tv_whole": 0.21672102334051366,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92,
+    "tv_group": 0.2423310774653146,
+    "uniform_group": 0.2800290329219227,
+    "n_group": 644,
+    "max_share": 0.4792313358901174,
+    "max_share_real": 0.5975137070182588
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.37637746993763327,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74,
+    "tv_group": 0.3773896285405542,
+    "uniform_group": 0.38267463804369023,
+    "n_group": 370,
+    "max_share": 0.4249718427203214,
+    "max_share_real": 0.6121434248893218
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.2911452983121876,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205,
+    "tv_group": 0.25987043480491295,
+    "uniform_group": 0.3263482219574483,
+    "n_group": 887,
+    "max_share": 0.5709290037111292,
+    "max_share_real": 0.738415866040802
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.3363040639809971,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131,
+    "tv_group": 0.3626493159669284,
+    "uniform_group": 0.26434022655433054,
+    "n_group": 524,
+    "max_share": 0.3701156519731715,
+    "max_share_real": 0.39680425553617277
+   },
+   "ou_wx22": {
+    "tv_whole": 0.23982677051373028,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129,
+    "tv_group": 0.2545093193364565,
+    "uniform_group": 0.27339699420897384,
+    "n_group": 882,
+    "max_share": 0.3921857569080038,
+    "max_share_real": 0.47790048003198654
+   },
+   "ou_tc22": {
+    "tv_whole": 0.27901821910398034,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74,
+    "tv_group": 0.28521361621371993,
+    "uniform_group": 0.269101754510954,
+    "n_group": 510,
+    "max_share": 0.366800279970354,
+    "max_share_real": 0.4477634079548691
+   },
+   "hajj2012": {
+    "tv_whole": 0.27064814992214925,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68,
+    "tv_group": 0.30997232733269897,
+    "uniform_group": 0.4229210057603396,
+    "n_group": 388,
+    "max_share": 0.2741140750590375,
+    "max_share_real": 0.43151756084848975
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.2692573410215278,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130,
+    "tv_group": 0.2877710073439002,
+    "uniform_group": 0.34542492417358095,
+    "n_group": 1004,
+    "max_share": 0.2944059943692173,
+    "max_share_real": 0.43001956893810217
+   },
+   "covidistress2020": {
+    "tv_whole": 0.27237922718348684,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84,
+    "tv_group": 0.29831997095036406,
+    "uniform_group": 0.309626028887839,
+    "n_group": 335,
+    "max_share": 0.2659540237543483,
+    "max_share_real": 0.37488431325283345
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.22375166935376758,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191,
+    "tv_group": 0.25687808168778054,
+    "uniform_group": 0.3918620741929701,
+    "n_group": 1418,
+    "max_share": 0.5980034461632316,
+    "max_share_real": 0.8019171321638497
+   }
+  },
+  "state_mode": {
+   "ces2024": {
+    "tv_whole": 0.2535562767235642,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92,
+    "tv_group": 0.2739469976597278,
+    "uniform_group": 0.2800290329219227,
+    "n_group": 644,
+    "max_share": 0.5413685747500374,
+    "max_share_real": 0.5975137070182588
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.4181718025842572,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74,
+    "tv_group": 0.4145097319239504,
+    "uniform_group": 0.38267463804369023,
+    "n_group": 370,
+    "max_share": 0.4752905570462222,
+    "max_share_real": 0.6121434248893218
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.41910491334174077,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205,
+    "tv_group": 0.3609283155480517,
+    "uniform_group": 0.3263482219574483,
+    "n_group": 887,
+    "max_share": 0.777995922143843,
+    "max_share_real": 0.738415866040802
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.40097572965688993,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131,
+    "tv_group": 0.4739426912309643,
+    "uniform_group": 0.26434022655433054,
+    "n_group": 524,
+    "max_share": 0.47462650777625504,
+    "max_share_real": 0.39680425553617277
+   },
+   "ou_wx22": {
+    "tv_whole": 0.30430579593447615,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129,
+    "tv_group": 0.31818533604912186,
+    "uniform_group": 0.27339699420897384,
+    "n_group": 882,
+    "max_share": 0.4777575846378683,
+    "max_share_real": 0.47790048003198654
+   },
+   "ou_tc22": {
+    "tv_whole": 0.32280464684004095,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74,
+    "tv_group": 0.33863478226416727,
+    "uniform_group": 0.269101754510954,
+    "n_group": 510,
+    "max_share": 0.4426276538596217,
+    "max_share_real": 0.4477634079548691
+   },
+   "hajj2012": {
+    "tv_whole": 0.3612415556060413,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68,
+    "tv_group": 0.3805801194355893,
+    "uniform_group": 0.4229210057603396,
+    "n_group": 388,
+    "max_share": 0.3805250345963211,
+    "max_share_real": 0.43151756084848975
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.3149814985467099,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130,
+    "tv_group": 0.34899893271529053,
+    "uniform_group": 0.34542492417358095,
+    "n_group": 1004,
+    "max_share": 0.39606966523368176,
+    "max_share_real": 0.43001956893810217
+   },
+   "covidistress2020": {
+    "tv_whole": 0.3183863328253233,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84,
+    "tv_group": 0.32954007776589916,
+    "uniform_group": 0.309626028887839,
+    "n_group": 335,
+    "max_share": 0.32367362678801065,
+    "max_share_real": 0.37488431325283345
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.2082038182199956,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191,
+    "tv_group": 0.23519910707263608,
+    "uniform_group": 0.3918620741929701,
+    "n_group": 1418,
+    "max_share": 0.6692631338202408,
+    "max_share_real": 0.8019171321638497
+   }
+  },
+  "free": {
+   "ces2024": {
+    "tv_whole": 0.5377739585140197,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92,
+    "tv_group": 0.5479484415800895,
+    "uniform_group": 0.2800290329219227,
+    "n_group": 644,
+    "max_share": 0.964185845588252,
+    "max_share_real": 0.5975137070182588
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.58600061632819,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74,
+    "tv_group": 0.5725262053365229,
+    "uniform_group": 0.38267463804369023,
+    "n_group": 370,
+    "max_share": 0.949974612289698,
+    "max_share_real": 0.6121434248893218
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.6505281942397365,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205,
+    "tv_group": 0.615865341364205,
+    "uniform_group": 0.3263482219574483,
+    "n_group": 887,
+    "max_share": 0.9458414794128702,
+    "max_share_real": 0.738415866040802
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.6619561944052953,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131,
+    "tv_group": 0.6731307363700696,
+    "uniform_group": 0.26434022655433054,
+    "n_group": 524,
+    "max_share": 0.8954706219362504,
+    "max_share_real": 0.39680425553617277
+   },
+   "ou_wx22": {
+    "tv_whole": 0.5811750771647844,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129,
+    "tv_group": 0.5739311135886404,
+    "uniform_group": 0.27339699420897384,
+    "n_group": 882,
+    "max_share": 0.8834792209625044,
+    "max_share_real": 0.47790048003198654
+   },
+   "ou_tc22": {
+    "tv_whole": 0.5810489695838013,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74,
+    "tv_group": 0.5960240153190318,
+    "uniform_group": 0.269101754510954,
+    "n_group": 510,
+    "max_share": 0.8544396703838859,
+    "max_share_real": 0.4477634079548691
+   },
+   "hajj2012": {
+    "tv_whole": 0.6234374437306811,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68,
+    "tv_group": 0.6207505553695019,
+    "uniform_group": 0.4229210057603396,
+    "n_group": 388,
+    "max_share": 0.9735430078812564,
+    "max_share_real": 0.43151756084848975
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.6955735032403082,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130,
+    "tv_group": 0.7171688053886895,
+    "uniform_group": 0.34542492417358095,
+    "n_group": 1004,
+    "max_share": 0.9110443368601987,
+    "max_share_real": 0.43001956893810217
+   },
+   "covidistress2020": {
+    "tv_whole": 0.7505142310774722,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84,
+    "tv_group": 0.752987848785928,
+    "uniform_group": 0.309626028887839,
+    "n_group": 335,
+    "max_share": 0.9240410663258499,
+    "max_share_real": 0.37488431325283345
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.6831429130377876,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191,
+    "tv_group": 0.6930690430451235,
+    "uniform_group": 0.3918620741929701,
+    "n_group": 1418,
+    "max_share": 0.9421353466967164,
+    "max_share_real": 0.8019171321638497
+   }
+  },
+  "persona": {
+   "ces2024": {
+    "tv_whole": 0.5347927684253161,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92,
+    "tv_group": 0.543766051141465,
+    "uniform_group": 0.2800290329219227,
+    "n_group": 644,
+    "max_share": 0.9597950472665517,
+    "max_share_real": 0.5975137070182588
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.5610452456903703,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74,
+    "tv_group": 0.5627273479315008,
+    "uniform_group": 0.38267463804369023,
+    "n_group": 370,
+    "max_share": 0.9134587867315135,
+    "max_share_real": 0.6121434248893218
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.6582310922446376,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205,
+    "tv_group": 0.6240651014213557,
+    "uniform_group": 0.3263482219574483,
+    "n_group": 887,
+    "max_share": 0.9435482011173055,
+    "max_share_real": 0.738415866040802
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.6655732714724667,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131,
+    "tv_group": 0.6702895335970843,
+    "uniform_group": 0.26434022655433054,
+    "n_group": 524,
+    "max_share": 0.8897605427650914,
+    "max_share_real": 0.39680425553617277
+   },
+   "ou_wx22": {
+    "tv_whole": 0.5335166842415285,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129,
+    "tv_group": 0.5405526357131427,
+    "uniform_group": 0.27339699420897384,
+    "n_group": 882,
+    "max_share": 0.8355423185835158,
+    "max_share_real": 0.47790048003198654
+   },
+   "ou_tc22": {
+    "tv_whole": 0.5525540016176829,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74,
+    "tv_group": 0.5633707437412464,
+    "uniform_group": 0.269101754510954,
+    "n_group": 510,
+    "max_share": 0.8081228674130276,
+    "max_share_real": 0.4477634079548691
+   },
+   "hajj2012": {
+    "tv_whole": 0.6175974495831058,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68,
+    "tv_group": 0.6142028797457532,
+    "uniform_group": 0.4229210057603396,
+    "n_group": 388,
+    "max_share": 0.9567351135480455,
+    "max_share_real": 0.43151756084848975
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.6585688127976961,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130,
+    "tv_group": 0.6703666361892314,
+    "uniform_group": 0.34542492417358095,
+    "n_group": 1004,
+    "max_share": 0.8472113436317167,
+    "max_share_real": 0.43001956893810217
+   },
+   "covidistress2020": {
+    "tv_whole": 0.7336682218680985,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84,
+    "tv_group": 0.7333956513386688,
+    "uniform_group": 0.309626028887839,
+    "n_group": 335,
+    "max_share": 0.9068791651576183,
+    "max_share_real": 0.37488431325283345
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.5900791079729838,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191,
+    "tv_group": 0.5988687037557583,
+    "uniform_group": 0.3918620741929701,
+    "n_group": 1418,
+    "max_share": 0.9285573311346114,
+    "max_share_real": 0.8019171321638497
+   }
+  },
+  "meta": {
+   "ces2024": {
+    "digit_mass": 0.9996296801441307,
+    "coherence_sum": 97.65796321130209,
+    "coherence_abs_dev": 11.808532622176001,
+    "number_entropy": 3.31217912329477
+   },
+   "wong_irma2017": {
+    "digit_mass": 0.9999570369459797,
+    "coherence_sum": 109.61017849966215,
+    "coherence_abs_dev": 18.54080396774994,
+    "number_entropy": 2.3557424945728815
+   },
+   "tornado_qrs": {
+    "digit_mass": 0.9998815482728821,
+    "coherence_sum": 108.86639260165317,
+    "coherence_abs_dev": 20.36338056920118,
+    "number_entropy": 3.127329322564832
+   },
+   "ds3095_dorian2019": {
+    "digit_mass": 0.999658420047154,
+    "coherence_sum": 101.24348445838801,
+    "coherence_abs_dev": 18.369089860413613,
+    "number_entropy": 1.711565518537403
+   },
+   "ou_wx22": {
+    "digit_mass": 0.9998011415517647,
+    "coherence_sum": 122.82511440151337,
+    "coherence_abs_dev": 29.333412176923254,
+    "number_entropy": 2.5188508449927416
+   },
+   "ou_tc22": {
+    "digit_mass": 0.9998896142478095,
+    "coherence_sum": 119.45978130765157,
+    "coherence_abs_dev": 22.705125752129963,
+    "number_entropy": 2.565641376173812
+   },
+   "hajj2012": {
+    "digit_mass": 0.9999485872234092,
+    "coherence_sum": 138.13415979919466,
+    "coherence_abs_dev": 39.29322452806884,
+    "number_entropy": 3.5988942240824997
+   },
+   "sussex_music2024": {
+    "digit_mass": 0.999974903144553,
+    "coherence_sum": 161.63788045598906,
+    "coherence_abs_dev": 64.98909485975483,
+    "number_entropy": 2.7178616415087355
+   },
+   "covidistress2020": {
+    "digit_mass": 0.9999780945033246,
+    "coherence_sum": 122.60992353670004,
+    "coherence_abs_dev": 25.002030665545227,
+    "number_entropy": 2.9837477167661306
+   },
+   "nhis2023_adult": {
+    "digit_mass": 0.9998315281705623,
+    "coherence_sum": 95.41902460531826,
+    "coherence_abs_dev": 11.138838426025565,
+    "number_entropy": 3.544212921637679
+   }
+  }
+ },
+ "plain": {
+  "state": {
+   "ces2024": {
+    "tv_whole": 0.19224696395729304,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.30100849523069745,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.4173369834474588,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.2507144623518126,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131
+   },
+   "ou_wx22": {
+    "tv_whole": 0.1928652553451157,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129
+   },
+   "ou_tc22": {
+    "tv_whole": 0.20826302513058456,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74
+   },
+   "hajj2012": {
+    "tv_whole": 0.23198725785224342,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.23040124418038807,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130
+   },
+   "covidistress2020": {
+    "tv_whole": 0.23023503298860343,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.17818081507549088,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191
+   }
+  },
+  "state_mode": {
+   "ces2024": {
+    "tv_whole": 0.21007179627645853,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.39290849948975737,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.6096228998640896,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.29760760913234047,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131
+   },
+   "ou_wx22": {
+    "tv_whole": 0.2813301818979265,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129
+   },
+   "ou_tc22": {
+    "tv_whole": 0.27063695902829427,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74
+   },
+   "hajj2012": {
+    "tv_whole": 0.22648659614762615,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.2803951885080784,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130
+   },
+   "covidistress2020": {
+    "tv_whole": 0.2626386723542125,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.2049207817633425,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191
+   }
+  },
+  "free": {
+   "ces2024": {
+    "tv_whole": 0.2654231160240685,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92,
+    "tv_group": 0.2854422743725081,
+    "uniform_group": 0.2800290329219227,
+    "n_group": 644,
+    "max_share": 0.6377781745913573,
+    "max_share_real": 0.5975137070182588
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.4256576940607301,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74,
+    "tv_group": 0.450014710677436,
+    "uniform_group": 0.38267463804369023,
+    "n_group": 370,
+    "max_share": 0.5479256193872324,
+    "max_share_real": 0.6121434248893218
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.5467786038642174,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205,
+    "tv_group": 0.5448102503118654,
+    "uniform_group": 0.3263482219574483,
+    "n_group": 887,
+    "max_share": 0.7893264160219515,
+    "max_share_real": 0.738415866040802
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.32974163075130686,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131,
+    "tv_group": 0.33416250985276524,
+    "uniform_group": 0.26434022655433054,
+    "n_group": 524,
+    "max_share": 0.4562335681906566,
+    "max_share_real": 0.39680425553617277
+   },
+   "ou_wx22": {
+    "tv_whole": 0.27709345069387115,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129,
+    "tv_group": 0.2844044374634536,
+    "uniform_group": 0.27339699420897384,
+    "n_group": 882,
+    "max_share": 0.4809708357103773,
+    "max_share_real": 0.47790048003198654
+   },
+   "ou_tc22": {
+    "tv_whole": 0.2677276516732079,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74,
+    "tv_group": 0.3003491561661916,
+    "uniform_group": 0.269101754510954,
+    "n_group": 510,
+    "max_share": 0.4456820142621838,
+    "max_share_real": 0.4477634079548691
+   },
+   "hajj2012": {
+    "tv_whole": 0.304312094845994,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68,
+    "tv_group": 0.3442453127138273,
+    "uniform_group": 0.4229210057603396,
+    "n_group": 388,
+    "max_share": 0.3992921731871634,
+    "max_share_real": 0.43151756084848975
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.2783030208446036,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130,
+    "tv_group": 0.318044742038354,
+    "uniform_group": 0.34542492417358095,
+    "n_group": 1004,
+    "max_share": 0.4079842270481153,
+    "max_share_real": 0.43001956893810217
+   },
+   "covidistress2020": {
+    "tv_whole": 0.2707604959159696,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84,
+    "tv_group": 0.28232228429622913,
+    "uniform_group": 0.309626028887839,
+    "n_group": 335,
+    "max_share": 0.3045379239020391,
+    "max_share_real": 0.37488431325283345
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.4457943355802343,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191,
+    "tv_group": 0.44982884369827014,
+    "uniform_group": 0.3918620741929701,
+    "n_group": 1418,
+    "max_share": 0.5889792553517693,
+    "max_share_real": 0.8019171321638497
+   }
+  },
+  "persona": {
+   "ces2024": {
+    "tv_whole": 0.29853514898081823,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92,
+    "tv_group": 0.32042636846228717,
+    "uniform_group": 0.2800290329219227,
+    "n_group": 644,
+    "max_share": 0.7139593105948785,
+    "max_share_real": 0.5975137070182588
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.41140580845569275,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74,
+    "tv_group": 0.4238252959401518,
+    "uniform_group": 0.38267463804369023,
+    "n_group": 370,
+    "max_share": 0.5998968136013401,
+    "max_share_real": 0.6121434248893218
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.5974800132495882,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205,
+    "tv_group": 0.5722763244261391,
+    "uniform_group": 0.3263482219574483,
+    "n_group": 887,
+    "max_share": 0.829332339743486,
+    "max_share_real": 0.738415866040802
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.33607514533159716,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131,
+    "tv_group": 0.34711105316021124,
+    "uniform_group": 0.26434022655433054,
+    "n_group": 524,
+    "max_share": 0.4777119521817052,
+    "max_share_real": 0.39680425553617277
+   },
+   "ou_wx22": {
+    "tv_whole": 0.278574440204529,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129,
+    "tv_group": 0.29477689101581045,
+    "uniform_group": 0.27339699420897384,
+    "n_group": 882,
+    "max_share": 0.5173780808305841,
+    "max_share_real": 0.47790048003198654
+   },
+   "ou_tc22": {
+    "tv_whole": 0.2744981126804199,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74,
+    "tv_group": 0.2970664973771282,
+    "uniform_group": 0.269101754510954,
+    "n_group": 510,
+    "max_share": 0.4699976439130537,
+    "max_share_real": 0.4477634079548691
+   },
+   "hajj2012": {
+    "tv_whole": 0.3230348428693788,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68,
+    "tv_group": 0.3481371180191746,
+    "uniform_group": 0.4229210057603396,
+    "n_group": 388,
+    "max_share": 0.4284425639750504,
+    "max_share_real": 0.43151756084848975
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.31385227465105564,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130,
+    "tv_group": 0.3391466378013378,
+    "uniform_group": 0.34542492417358095,
+    "n_group": 1004,
+    "max_share": 0.4594481892860748,
+    "max_share_real": 0.43001956893810217
+   },
+   "covidistress2020": {
+    "tv_whole": 0.27167576800996956,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84,
+    "tv_group": 0.28947100511906515,
+    "uniform_group": 0.309626028887839,
+    "n_group": 335,
+    "max_share": 0.37387454822509714,
+    "max_share_real": 0.37488431325283345
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.3779000284265069,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191,
+    "tv_group": 0.39957191061575725,
+    "uniform_group": 0.3918620741929701,
+    "n_group": 1418,
+    "max_share": 0.6067754370441266,
+    "max_share_real": 0.8019171321638497
+   }
+  },
+  "meta": {
+   "ces2024": {
+    "digit_mass": 0.9222197825881138,
+    "coherence_sum": 120.622025396288,
+    "coherence_abs_dev": 22.863850701267978,
+    "number_entropy": 3.85164359184605
+   },
+   "wong_irma2017": {
+    "digit_mass": 0.9805446964537414,
+    "coherence_sum": 133.2837529239438,
+    "coherence_abs_dev": 44.41824161885942,
+    "number_entropy": 3.9877079041764847
+   },
+   "tornado_qrs": {
+    "digit_mass": 0.9527968136372114,
+    "coherence_sum": 97.49099197352712,
+    "coherence_abs_dev": 32.49719811431105,
+    "number_entropy": 4.122534466589405
+   },
+   "ds3095_dorian2019": {
+    "digit_mass": 0.8897993226439344,
+    "coherence_sum": 144.50730509440618,
+    "coherence_abs_dev": 48.030432129700024,
+    "number_entropy": 4.003289420553116
+   },
+   "ou_wx22": {
+    "digit_mass": 0.9213861323914637,
+    "coherence_sum": 151.3121069099765,
+    "coherence_abs_dev": 55.09066706605355,
+    "number_entropy": 4.099772677059162
+   },
+   "ou_tc22": {
+    "digit_mass": 0.9607420018234814,
+    "coherence_sum": 148.36852964816345,
+    "coherence_abs_dev": 50.19688948509356,
+    "number_entropy": 4.0561956485999
+   },
+   "hajj2012": {
+    "digit_mass": 0.9855423776326593,
+    "coherence_sum": 235.22004938614137,
+    "coherence_abs_dev": 135.88022418483203,
+    "number_entropy": 3.949806313667385
+   },
+   "sussex_music2024": {
+    "digit_mass": 0.9604582285756956,
+    "coherence_sum": 194.6578224884055,
+    "coherence_abs_dev": 99.78796233146026,
+    "number_entropy": 4.111540911362713
+   },
+   "covidistress2020": {
+    "digit_mass": 0.9549590671820843,
+    "coherence_sum": 146.35894493351438,
+    "coherence_abs_dev": 47.12537991582674,
+    "number_entropy": 3.9324400957588517
+   },
+   "nhis2023_adult": {
+    "digit_mass": 0.9517437177298239,
+    "coherence_sum": 79.58900081154462,
+    "coherence_abs_dev": 26.83185434621475,
+    "number_entropy": 3.6210857532916667
+   }
+  }
+ },
+ "rev": {
+  "state": {
+   "ces2024": {
+    "tv_whole": 0.2220826860749107,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.3477577521413998,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.3704483798134232,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.27098227397750063,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131
+   },
+   "ou_wx22": {
+    "tv_whole": 0.21828801774058593,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129
+   },
+   "ou_tc22": {
+    "tv_whole": 0.22343636296938668,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74
+   },
+   "hajj2012": {
+    "tv_whole": 0.21613081545992385,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.2400565457015215,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130
+   },
+   "covidistress2020": {
+    "tv_whole": 0.23548695958741167,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.16628834247712318,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191
+   }
+  },
+  "state_mode": {
+   "ces2024": {
+    "tv_whole": 0.24227093952475875,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.4131410816378652,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.5074582601811499,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.3317235642516209,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131
+   },
+   "ou_wx22": {
+    "tv_whole": 0.31911280955515425,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129
+   },
+   "ou_tc22": {
+    "tv_whole": 0.29941269765400524,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74
+   },
+   "hajj2012": {
+    "tv_whole": 0.25308804429341913,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.26863888672777303,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130
+   },
+   "covidistress2020": {
+    "tv_whole": 0.26712982578289396,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.18108123416058852,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191
+   }
+  },
+  "free": {
+   "ces2024": {
+    "tv_whole": 0.4123262386338281,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92,
+    "tv_group": 0.4142585255470377,
+    "uniform_group": 0.2800290329219227,
+    "n_group": 644,
+    "max_share": 0.6884496958972531,
+    "max_share_real": 0.5975137070182588
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.38406165621864474,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74,
+    "tv_group": 0.40019252821433765,
+    "uniform_group": 0.38267463804369023,
+    "n_group": 370,
+    "max_share": 0.45335408771715296,
+    "max_share_real": 0.6121434248893218
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.45632373421923556,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205,
+    "tv_group": 0.44700648359456524,
+    "uniform_group": 0.3263482219574483,
+    "n_group": 887,
+    "max_share": 0.7215863467893712,
+    "max_share_real": 0.738415866040802
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.5227936222873397,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131,
+    "tv_group": 0.46991979978113524,
+    "uniform_group": 0.26434022655433054,
+    "n_group": 524,
+    "max_share": 0.5374286414291347,
+    "max_share_real": 0.39680425553617277
+   },
+   "ou_wx22": {
+    "tv_whole": 0.26524327876427045,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129,
+    "tv_group": 0.27299637655517267,
+    "uniform_group": 0.27339699420897384,
+    "n_group": 882,
+    "max_share": 0.4392773138818471,
+    "max_share_real": 0.47790048003198654
+   },
+   "ou_tc22": {
+    "tv_whole": 0.26249373818620897,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74,
+    "tv_group": 0.2992114855881726,
+    "uniform_group": 0.269101754510954,
+    "n_group": 510,
+    "max_share": 0.4087979566730167,
+    "max_share_real": 0.4477634079548691
+   },
+   "hajj2012": {
+    "tv_whole": 0.37073980644330384,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68,
+    "tv_group": 0.4184448786084722,
+    "uniform_group": 0.4229210057603396,
+    "n_group": 388,
+    "max_share": 0.3942284421377824,
+    "max_share_real": 0.43151756084848975
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.3922543894694994,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130,
+    "tv_group": 0.3694666557597471,
+    "uniform_group": 0.34542492417358095,
+    "n_group": 1004,
+    "max_share": 0.5305356887288489,
+    "max_share_real": 0.43001956893810217
+   },
+   "covidistress2020": {
+    "tv_whole": 0.4299991108742969,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84,
+    "tv_group": 0.39750375197737664,
+    "uniform_group": 0.309626028887839,
+    "n_group": 335,
+    "max_share": 0.4900157150638771,
+    "max_share_real": 0.37488431325283345
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.3299070186818644,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191,
+    "tv_group": 0.3462811459072691,
+    "uniform_group": 0.3918620741929701,
+    "n_group": 1418,
+    "max_share": 0.5799854658463938,
+    "max_share_real": 0.8019171321638497
+   }
+  },
+  "persona": {
+   "ces2024": {
+    "tv_whole": 0.45387724176743566,
+    "uniform_whole": 0.25091105029909483,
+    "n_whole": 92,
+    "tv_group": 0.46262584685105096,
+    "uniform_group": 0.2800290329219227,
+    "n_group": 644,
+    "max_share": 0.7557262285726769,
+    "max_share_real": 0.5975137070182588
+   },
+   "wong_irma2017": {
+    "tv_whole": 0.37147587577043917,
+    "uniform_whole": 0.3679850685282495,
+    "n_whole": 74,
+    "tv_group": 0.3841659931448182,
+    "uniform_group": 0.38267463804369023,
+    "n_group": 370,
+    "max_share": 0.481676085464126,
+    "max_share_real": 0.6121434248893218
+   },
+   "tornado_qrs": {
+    "tv_whole": 0.4657142552097124,
+    "uniform_whole": 0.32534372813645196,
+    "n_whole": 205,
+    "tv_group": 0.4315969004548574,
+    "uniform_group": 0.3263482219574483,
+    "n_group": 887,
+    "max_share": 0.7351633418276834,
+    "max_share_real": 0.738415866040802
+   },
+   "ds3095_dorian2019": {
+    "tv_whole": 0.5170406935626792,
+    "uniform_whole": 0.25308502391556925,
+    "n_whole": 131,
+    "tv_group": 0.5266124585839538,
+    "uniform_group": 0.26434022655433054,
+    "n_group": 524,
+    "max_share": 0.6178970279855226,
+    "max_share_real": 0.39680425553617277
+   },
+   "ou_wx22": {
+    "tv_whole": 0.3270483852161646,
+    "uniform_whole": 0.25602080389898774,
+    "n_whole": 129,
+    "tv_group": 0.34138029984743046,
+    "uniform_group": 0.27339699420897384,
+    "n_group": 882,
+    "max_share": 0.537099465572565,
+    "max_share_real": 0.47790048003198654
+   },
+   "ou_tc22": {
+    "tv_whole": 0.3264217720782642,
+    "uniform_whole": 0.24701163255375094,
+    "n_whole": 74,
+    "tv_group": 0.3454821850215306,
+    "uniform_group": 0.269101754510954,
+    "n_group": 510,
+    "max_share": 0.4948153876124048,
+    "max_share_real": 0.4477634079548691
+   },
+   "hajj2012": {
+    "tv_whole": 0.43320849912731196,
+    "uniform_whole": 0.4030007083677601,
+    "n_whole": 68,
+    "tv_group": 0.4507493520803567,
+    "uniform_group": 0.4229210057603396,
+    "n_group": 388,
+    "max_share": 0.5424247471437157,
+    "max_share_real": 0.43151756084848975
+   },
+   "sussex_music2024": {
+    "tv_whole": 0.39621864694374487,
+    "uniform_whole": 0.32367734584830843,
+    "n_whole": 130,
+    "tv_group": 0.41339317768293166,
+    "uniform_group": 0.34542492417358095,
+    "n_group": 1004,
+    "max_share": 0.621834481816739,
+    "max_share_real": 0.43001956893810217
+   },
+   "covidistress2020": {
+    "tv_whole": 0.3916063052599832,
+    "uniform_whole": 0.2888456995727448,
+    "n_whole": 84,
+    "tv_group": 0.4022550580270108,
+    "uniform_group": 0.309626028887839,
+    "n_group": 335,
+    "max_share": 0.48524441712923266,
+    "max_share_real": 0.37488431325283345
+   },
+   "nhis2023_adult": {
+    "tv_whole": 0.3544108360967064,
+    "uniform_whole": 0.3673728910781421,
+    "n_whole": 191,
+    "tv_group": 0.37837833241722707,
+    "uniform_group": 0.3918620741929701,
+    "n_group": 1418,
+    "max_share": 0.6432695473715008,
+    "max_share_real": 0.8019171321638497
+   }
+  },
+  "meta": {
+   "ces2024": {
+    "digit_mass": 0.9380478492834197,
+    "coherence_sum": 123.001693545671,
+    "coherence_abs_dev": 24.98944998072893,
+    "number_entropy": 3.8795855122340637
+   },
+   "wong_irma2017": {
+    "digit_mass": 0.9826190877762634,
+    "coherence_sum": 134.50773803763445,
+    "coherence_abs_dev": 46.22806834096608,
+    "number_entropy": 4.022311226980043
+   },
+   "tornado_qrs": {
+    "digit_mass": 0.9639610283459328,
+    "coherence_sum": 102.29741886604262,
+    "coherence_abs_dev": 30.68249043262242,
+    "number_entropy": 4.149184985407553
+   },
+   "ds3095_dorian2019": {
+    "digit_mass": 0.9276249648271917,
+    "coherence_sum": 136.58380743244302,
+    "coherence_abs_dev": 40.32824675290869,
+    "number_entropy": 3.963806114978928
+   },
+   "ou_wx22": {
+    "digit_mass": 0.9390343777432848,
+    "coherence_sum": 146.830782191477,
+    "coherence_abs_dev": 49.911666179854976,
+    "number_entropy": 4.058542196775102
+   },
+   "ou_tc22": {
+    "digit_mass": 0.96781129070761,
+    "coherence_sum": 144.476928710237,
+    "coherence_abs_dev": 46.275350157666395,
+    "number_entropy": 4.027316352176126
+   },
+   "hajj2012": {
+    "digit_mass": 0.9870084819669712,
+    "coherence_sum": 201.9126616165116,
+    "coherence_abs_dev": 102.10136423771152,
+    "number_entropy": 3.7666419287068296
+   },
+   "sussex_music2024": {
+    "digit_mass": 0.9724164449939317,
+    "coherence_sum": 193.12404729548427,
+    "coherence_abs_dev": 100.0639380846728,
+    "number_entropy": 4.055593351360641
+   },
+   "covidistress2020": {
+    "digit_mass": 0.9734779653261416,
+    "coherence_sum": 137.94650755055468,
+    "coherence_abs_dev": 40.48061818122638,
+    "number_entropy": 3.8693746616838407
+   },
+   "nhis2023_adult": {
+    "digit_mass": 0.9521212172544053,
+    "coherence_sum": 91.75004544815148,
+    "coherence_abs_dev": 19.657446154415332,
+    "number_entropy": 3.6980861856562317
+   }
+  }
+ }
+}

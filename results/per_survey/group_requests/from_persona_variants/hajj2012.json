@@ -1,0 +1,15 @@
+{
+ "survey": "hajj2012",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 268,
+   "n_pairs": 272,
+   "people_fully_parsed": 160
+  },
+  "haiku": {
+   "n_pairs_defined": 272,
+   "n_pairs": 272,
+   "people_fully_parsed": 200
+  }
+ }
+}

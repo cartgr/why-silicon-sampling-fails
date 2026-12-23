@@ -1,0 +1,80 @@
+{
+ "file": {
+  "size": 24828322,
+  "sha256": "5de61486d0b557920f960cbe8b7579f51cdea2d80e74cf647b583967a3642a68"
+ },
+ "rows": {
+  "rows": 211225,
+  "repeated_comment_rater_pairs": 0,
+  "dropped_very_unclear": 0,
+  "dropped_no_emotion": 3411,
+  "retained": 207814,
+  "retained_with_several_groups_ticked": 18024,
+  "comments_with_any_retained_rater": 58009,
+  "rows_whose_text_differs_from_the_first_of_the_comment": 0,
+  "raters": 82
+ },
+ "comments": {
+  "with_at_least_3_retained_raters": 56451,
+  "with_a_strict_plurality_group": 50843,
+  "dropped_longer_than_512": 2,
+  "kept": 50841
+ },
+ "train": {
+  "comments": 16000,
+  "sequences": 64000,
+  "passes": 4,
+  "raters_per_comment": {
+   "3": 11104,
+   "4": 785,
+   "5": 4111
+  },
+  "share_of_sequences_whose_rater_label_differs_from_plurality": 0.235609375,
+  "share_of_comments_whose_raters_all_agree": 0.3459375,
+  "mean_entropy_of_rater_votes_nats": 0.48174657050664477,
+  "group_marginal_rater_labels": {
+   "anger": 0.1182,
+   "disgust": 0.0162,
+   "fear": 0.0166,
+   "joy": 0.3932,
+   "sadness": 0.0697,
+   "surprise": 0.1122,
+   "neutral": 0.2739
+  },
+  "group_marginal_plurality": {
+   "anger": 0.1159,
+   "disgust": 0.0119,
+   "fear": 0.0138,
+   "joy": 0.4122,
+   "sadness": 0.0655,
+   "surprise": 0.1013,
+   "neutral": 0.2794
+  },
+  "letter_marginal_rater_labels": {
+   "A": 0.1439,
+   "B": 0.146,
+   "C": 0.144,
+   "D": 0.1415,
+   "E": 0.1408,
+   "F": 0.1391,
+   "G": 0.1446
+  },
+  "letter_marginal_plurality": {
+   "A": 0.1457,
+   "B": 0.1452,
+   "C": 0.1438,
+   "D": 0.1391,
+   "E": 0.1414,
+   "F": 0.1397,
+   "G": 0.1451
+  },
+  "mean_tokens": 69.71325,
+  "max_tokens": 370
+ },
+ "held": {
+  "comments": 500,
+  "mean_entropy_of_rater_votes_nats": 0.4873080450333189,
+  "share_whose_first_rater_differs_from_plurality": 0.266
+ },
+ "seconds": 25.47139811515808
+}

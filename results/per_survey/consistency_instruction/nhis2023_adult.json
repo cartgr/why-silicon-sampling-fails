@@ -1,0 +1,34 @@
+{
+ "survey": "nhis2023_adult",
+ "n_pairs": 955,
+ "control_personas": {
+  "luna": 200,
+  "haiku": 150
+ },
+ "parse": {
+  "luna__TREAT": {
+   "personas": 200,
+   "failed_strict_parse": 0,
+   "bad_questions": 0,
+   "bad_outcomes": 0
+  },
+  "luna__CONTROL": {
+   "personas": 200,
+   "failed_strict_parse": 0,
+   "bad_questions": 0,
+   "bad_outcomes": 0
+  },
+  "haiku__TREAT": {
+   "personas": 200,
+   "failed_strict_parse": 9,
+   "bad_questions": 10,
+   "bad_outcomes": 0
+  },
+  "haiku__CONTROL": {
+   "personas": 150,
+   "failed_strict_parse": 8,
+   "bad_questions": 8,
+   "bad_outcomes": 0
+  }
+ }
+}

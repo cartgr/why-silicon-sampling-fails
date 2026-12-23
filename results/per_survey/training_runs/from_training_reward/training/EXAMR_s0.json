@@ -1,0 +1,52 @@
+{
+ "check": {
+  "0": {
+   "n": 500,
+   "log_loss": 0.48238439801335337,
+   "share_correct_letter_on_top_full_vocabulary": 0.88,
+   "share_correct_letter_on_top_among_letters": 0.882,
+   "mean_probability_of_correct_letter": 0.710413350100629,
+   "mean_probability_on_the_four_letters": 0.8720742263165449,
+   "mean_top_letter_probability": 0.8643951693422943,
+   "mean_letter_entropy": 0.38439008915800704,
+   "n_wrong": 59,
+   "mean_top_letter_probability_when_wrong": 0.6405982228354353
+  },
+  "500": {
+   "n": 500,
+   "log_loss": 1.8525043833515606,
+   "share_correct_letter_on_top_full_vocabulary": 0.886,
+   "share_correct_letter_on_top_among_letters": 0.884,
+   "mean_probability_of_correct_letter": 0.8840103734061482,
+   "mean_probability_on_the_four_letters": 0.9999066138248913,
+   "mean_top_letter_probability": 0.9957337542762964,
+   "mean_letter_entropy": 0.012275047650670293,
+   "n_wrong": 58,
+   "mean_top_letter_probability_when_wrong": 0.9767313254573105
+  },
+  "1000": {
+   "n": 500,
+   "log_loss": 2.1793339267156253,
+   "share_correct_letter_on_top_full_vocabulary": 0.898,
+   "share_correct_letter_on_top_among_letters": 0.898,
+   "mean_probability_of_correct_letter": 0.8980580500199573,
+   "mean_probability_on_the_four_letters": 0.9999999447096952,
+   "mean_top_letter_probability": 0.9982493474509324,
+   "mean_letter_entropy": 0.004210658320217774,
+   "n_wrong": 51,
+   "mean_top_letter_probability_when_wrong": 0.9911112360426145
+  },
+  "2000": {
+   "n": 500,
+   "log_loss": 2.429811623712172,
+   "share_correct_letter_on_top_full_vocabulary": 0.894,
+   "share_correct_letter_on_top_among_letters": 0.894,
+   "mean_probability_of_correct_letter": 0.894731605501149,
+   "mean_probability_on_the_four_letters": 0.999999993189593,
+   "mean_top_letter_probability": 0.997069222566843,
+   "mean_letter_entropy": 0.007039714058260702,
+   "n_wrong": 53,
+   "mean_top_letter_probability_when_wrong": 0.9816179460538748
+  }
+ }
+}

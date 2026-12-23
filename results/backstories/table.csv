@@ -1,0 +1,6 @@
+population,rho,rho_lo,rho_hi,equivalent,eq_lo,eq_hi,pairs_defined,rho_V0,equivalent_V0,u1_value,u1_equivalent,u1_eq_lo,u1_eq_hi,S1_most_common,S2_entropy_rel,S7_never_chosen,S4_strength_rel,S3_group_diff_rel,personas_not_fully_parsed,answers_unparsed,outcomes_unparsed
+reasoning_low,0.1837,0.0825,0.3017,24.8,7.4,72.5,3304,0.1677,20,0.5519,2.06,1.82,2.42,0.877,0.254,0.527,0.963,0.657,3,5,0
+reasoning_off,0.2051,0.1190,0.2935,30.4,12.0,91.8,3222,0.1697,20,0.5385,1.92,1.71,2.26,0.891,0.226,0.550,1.129,0.767,0,0,0
+life_story,0.1962,0.0892,0.2991,28.0,12.3,64.3,3923,0.2006,29,0.5625,2.18,1.88,2.58,0.863,0.281,0.497,0.926,0.840,34,1021,41
+specific_individual,0.1659,0.0796,0.2603,19.3,8.6,38.6,3367,0.1742,22,0.5425,1.96,1.74,2.33,0.884,0.238,0.543,1.184,0.783,47,4144,130
+direct,0.3316,0.2178,0.4521,98.0,38.7,263.5,,,,0.8551,22.59,,,,,,,,,,

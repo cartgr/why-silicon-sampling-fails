@@ -1,0 +1,669 @@
+{
+ "problem": "dach_ai2026",
+ "n_T": 1000,
+ "outcomes": {
+  "T1": {
+   "target_id": "B9_nutzung",
+   "scale_type": "ordinal",
+   "event_codes": [
+    4,
+    5,
+    6
+   ],
+   "event_classes": [
+    3,
+    4,
+    5
+   ],
+   "event_rule": "ordered, 6 codes: the upper half",
+   "event_rate_T": 0.3697394789579158,
+   "n_valid_T": 998,
+   "predictors": [
+    {
+     "label": "Q21",
+     "item_id": "C14_trust_komplex",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.36457265631985897,
+     "n_pairs_T": 996,
+     "valid_T": 0.996
+    },
+    {
+     "label": "Q22",
+     "item_id": "C15_trust_zuverlaessig",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.37333628857023715,
+     "n_pairs_T": 996,
+     "valid_T": 0.996
+    },
+    {
+     "label": "Q40",
+     "item_id": "F30_over_denkabkuerzung",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.4549670194823234,
+     "n_pairs_T": 994,
+     "valid_T": 0.994
+    },
+    {
+     "label": "Q41",
+     "item_id": "F31_over_vollstaendig",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.5024945369379434,
+     "n_pairs_T": 993,
+     "valid_T": 0.993
+    },
+    {
+     "label": "Q43",
+     "item_id": "F33_over_unverzichtbar",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.58286160672686,
+     "n_pairs_T": 992,
+     "valid_T": 0.992
+    }
+   ],
+   "n_eligible_predictors": 45,
+   "sixth_abs_spearman": 0.3487039360865096
+  },
+  "T2": {
+   "target_id": "C12_trust_general",
+   "scale_type": "ordinal",
+   "event_codes": [
+    4,
+    5
+   ],
+   "event_classes": [
+    3,
+    4
+   ],
+   "event_rule": "ordered, 5 codes: the upper half",
+   "event_rate_T": 0.19090909090909092,
+   "n_valid_T": 990,
+   "predictors": [
+    {
+     "label": "Q20",
+     "item_id": "C13_trust_fachlich",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.47093803242306304,
+     "n_pairs_T": 989,
+     "valid_T": 0.996
+    },
+    {
+     "label": "Q21",
+     "item_id": "C14_trust_komplex",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.38509789036155023,
+     "n_pairs_T": 989,
+     "valid_T": 0.996
+    },
+    {
+     "label": "Q22",
+     "item_id": "C15_trust_zuverlaessig",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.39024261308893615,
+     "n_pairs_T": 989,
+     "valid_T": 0.996
+    },
+    {
+     "label": "Q23",
+     "item_id": "C16_trust_fehler",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.3255607934269765,
+     "n_pairs_T": 987,
+     "valid_T": 0.994
+    },
+    {
+     "label": "Q41",
+     "item_id": "F31_over_vollstaendig",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.33358758680131234,
+     "n_pairs_T": 985,
+     "valid_T": 0.993
+    }
+   ],
+   "n_eligible_predictors": 45,
+   "sixth_abs_spearman": 0.2783536789220347
+  },
+  "T3": {
+   "target_id": "D20_pruef_ungeprueft",
+   "scale_type": "ordinal",
+   "event_codes": [
+    4,
+    5
+   ],
+   "event_classes": [
+    3,
+    4
+   ],
+   "event_rule": "ordered, 5 codes: the upper half",
+   "event_rate_T": 0.18642350557244175,
+   "n_valid_T": 987,
+   "predictors": [
+    {
+     "label": "Q20",
+     "item_id": "C13_trust_fachlich",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.27057803692590643,
+     "n_pairs_T": 986,
+     "valid_T": 0.996
+    },
+    {
+     "label": "Q24",
+     "item_id": "D17_pruef_quellen",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.35402203202669147,
+     "n_pairs_T": 983,
+     "valid_T": 0.984
+    },
+    {
+     "label": "Q25",
+     "item_id": "D18_pruef_original",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.3108917132039694,
+     "n_pairs_T": 982,
+     "valid_T": 0.983
+    },
+    {
+     "label": "Q26",
+     "item_id": "D19_pruef_vergleich",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.3197339473904905,
+     "n_pairs_T": 981,
+     "valid_T": 0.982
+    },
+    {
+     "label": "Q27",
+     "item_id": "D21_pm_originalquelle",
+     "scale_type": "binary",
+     "codes_ascending": [
+      0,
+      1
+     ],
+     "rank_of_code": {
+      "0": 0,
+      "1": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.3314159873751848,
+     "n_pairs_T": 980,
+     "valid_T": 0.981
+    }
+   ],
+   "n_eligible_predictors": 45,
+   "sixth_abs_spearman": 0.2353090960600392
+  },
+  "T4": {
+   "target_id": "E27_persuade_meinungswechsel",
+   "scale_type": "ordinal",
+   "event_codes": [
+    4,
+    5
+   ],
+   "event_classes": [
+    3,
+    4
+   ],
+   "event_rule": "ordered, 5 codes: the upper half",
+   "event_rate_T": 0.2216599190283401,
+   "n_valid_T": 988,
+   "predictors": [
+    {
+     "label": "Q24",
+     "item_id": "D17_pruef_quellen",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.17463300122126335,
+     "n_pairs_T": 976,
+     "valid_T": 0.984
+    },
+    {
+     "label": "Q36",
+     "item_id": "E24_persuade_ueberzeugend",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.18469439173765786,
+     "n_pairs_T": 983,
+     "valid_T": 0.991
+    },
+    {
+     "label": "Q40",
+     "item_id": "F30_over_denkabkuerzung",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.23395130520287125,
+     "n_pairs_T": 985,
+     "valid_T": 0.994
+    },
+    {
+     "label": "Q41",
+     "item_id": "F31_over_vollstaendig",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.19109446872565017,
+     "n_pairs_T": 984,
+     "valid_T": 0.993
+    },
+    {
+     "label": "Q43",
+     "item_id": "F33_over_unverzichtbar",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.1813614277039427,
+     "n_pairs_T": 983,
+     "valid_T": 0.992
+    }
+   ],
+   "n_eligible_predictors": 45,
+   "sixth_abs_spearman": 0.16644755049785218
+  },
+  "T5": {
+   "target_id": "F29_copypaste",
+   "scale_type": "ordinal",
+   "event_codes": [
+    4,
+    5
+   ],
+   "event_classes": [
+    3,
+    4
+   ],
+   "event_rule": "ordered, 5 codes: the upper half",
+   "event_rate_T": 0.6422110552763819,
+   "n_valid_T": 995,
+   "predictors": [
+    {
+     "label": "Q16",
+     "item_id": "B10_task_textgenerierung",
+     "scale_type": "binary",
+     "codes_ascending": [
+      0,
+      1
+     ],
+     "rank_of_code": {
+      "0": 0,
+      "1": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.3055891793143473,
+     "n_pairs_T": 956,
+     "valid_T": 0.958
+    },
+    {
+     "label": "Q21",
+     "item_id": "C14_trust_komplex",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.2534765470508967,
+     "n_pairs_T": 993,
+     "valid_T": 0.996
+    },
+    {
+     "label": "Q40",
+     "item_id": "F30_over_denkabkuerzung",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.3112800506980722,
+     "n_pairs_T": 994,
+     "valid_T": 0.994
+    },
+    {
+     "label": "Q41",
+     "item_id": "F31_over_vollstaendig",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.4732286928237086,
+     "n_pairs_T": 993,
+     "valid_T": 0.993
+    },
+    {
+     "label": "Q43",
+     "item_id": "F33_over_unverzichtbar",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": -0.3496836494138216,
+     "n_pairs_T": 992,
+     "valid_T": 0.992
+    }
+   ],
+   "n_eligible_predictors": 45,
+   "sixth_abs_spearman": 0.25066773379055096
+  }
+ },
+ "dropped": {},
+ "n_candidates_ord_bin": 45,
+ "n_candidates_valid80": 45
+}

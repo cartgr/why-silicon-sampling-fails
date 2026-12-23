@@ -1,0 +1,15 @@
+{
+ "survey": "ds3095_dorian2019",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 630,
+   "n_pairs": 660,
+   "people_fully_parsed": 190
+  },
+  "haiku": {
+   "n_pairs_defined": 655,
+   "n_pairs": 660,
+   "people_fully_parsed": 197
+  }
+ }
+}

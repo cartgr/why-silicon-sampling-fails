@@ -1,0 +1,159 @@
+{
+ "surveys": [
+  "ces2024",
+  "wong_irma2017",
+  "tornado_qrs",
+  "ds3095_dorian2019",
+  "ou_wx22",
+  "ou_tc22",
+  "hajj2012",
+  "sussex_music2024",
+  "covidistress2020",
+  "nhis2023_adult"
+ ],
+ "min_rows": 100,
+ "real_draws": 50,
+ "questions": {
+  "coded": [
+   93,
+   75,
+   205,
+   132,
+   129,
+   74,
+   68,
+   132,
+   84,
+   191
+  ],
+  "kept": [
+   92,
+   66,
+   205,
+   132,
+   106,
+   72,
+   68,
+   130,
+   84,
+   109
+  ],
+  "missing_by_model": {
+   "luna": 0,
+   "sol": 0,
+   "astra": 0,
+   "haiku": 3,
+   "sonnet": 111,
+   "opus": 6
+  },
+  "coded_total": 1183,
+  "kept_total": 1064
+ },
+ "pairs": {
+  "all": [
+   465,
+   375,
+   1025,
+   660,
+   645,
+   370,
+   272,
+   660,
+   336,
+   955
+  ],
+  "reference_defined": [
+   463,
+   371,
+   895,
+   660,
+   645,
+   368,
+   272,
+   655,
+   336,
+   955
+  ],
+  "kept": [
+   458,
+   317,
+   893,
+   660,
+   529,
+   359,
+   272,
+   646,
+   336,
+   544
+  ],
+  "missing_by_model": {
+   "luna": 11,
+   "sol": 0,
+   "astra": 1,
+   "haiku": 16,
+   "sonnet": 545,
+   "opus": 40
+  },
+  "all_total": 5763,
+  "reference_defined_total": 5620,
+  "kept_total": 5014
+ },
+ "covariance_pairs": {
+  "all": [
+   465,
+   375,
+   1025,
+   660,
+   645,
+   370,
+   272,
+   660,
+   336,
+   955
+  ],
+  "held_out": [
+   465,
+   375,
+   735,
+   660,
+   645,
+   363,
+   256,
+   660,
+   336,
+   955
+  ],
+  "kept": [
+   465,
+   75,
+   536,
+   660,
+   640,
+   280,
+   256,
+   630,
+   336,
+   893
+  ],
+  "removed_by": {
+   "R": 679,
+   "FX": 0,
+   "P|luna": 0,
+   "P|sol": 0,
+   "P|astra": 0,
+   "P|haiku": 0,
+   "P|sonnet": 0,
+   "P|opus": 0,
+   "C|luna": 0,
+   "C|sol": 0,
+   "C|astra": 0,
+   "C|haiku": 0,
+   "C|sonnet": 0,
+   "C|opus": 0
+  },
+  "kept_with_reference_strength": 4751,
+  "all_total": 5763,
+  "held_out_total": 5450,
+  "kept_total": 4771
+ }
+}

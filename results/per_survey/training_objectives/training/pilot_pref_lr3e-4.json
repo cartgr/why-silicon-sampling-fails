@@ -1,0 +1,25 @@
+{
+ "data": "pref",
+ "seed": 0,
+ "lr": 0.0003,
+ "steps": 300,
+ "pilot": true,
+ "validation": {
+  "0": {
+   "loss": 0.6931471824645996,
+   "n": 500,
+   "share_margin_positive": 0.0,
+   "share_chosen_above_rejected": 0.462
+  },
+  "300": {
+   "loss": 0.6884090352058411,
+   "n": 500,
+   "share_margin_positive": 0.576,
+   "share_chosen_above_rejected": 0.456
+  }
+ },
+ "n_train_examples": 40000,
+ "seconds": 396.22701811790466,
+ "train_seconds": 374.22088861465454,
+ "gpu": "NVIDIA H200"
+}

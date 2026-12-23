@@ -1,0 +1,15 @@
+{
+ "survey": "ces2024",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 425,
+   "n_pairs": 465,
+   "people_fully_parsed": 170
+  },
+  "haiku": {
+   "n_pairs_defined": 455,
+   "n_pairs": 465,
+   "people_fully_parsed": 200
+  }
+ }
+}

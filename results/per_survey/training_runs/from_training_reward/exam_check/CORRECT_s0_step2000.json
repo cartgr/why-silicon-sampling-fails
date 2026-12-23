@@ -1,0 +1,14 @@
+{
+ "check": {
+  "n": 500,
+  "log_loss": 0.2599462053356692,
+  "share_correct_letter_on_top_full_vocabulary": 0.918,
+  "share_correct_letter_on_top_among_letters": 0.912,
+  "mean_probability_of_correct_letter": 0.8745201329899719,
+  "mean_probability_on_the_four_letters": 0.9999022046628743,
+  "mean_top_letter_probability": 0.9152964047136589,
+  "mean_letter_entropy": 0.24290757959450035,
+  "n_wrong": 44,
+  "mean_top_letter_probability_when_wrong": 0.6577478113083405
+ }
+}

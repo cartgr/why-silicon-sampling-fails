@@ -1,0 +1,149 @@
+{
+ "survey": "hajj2012",
+ "n_T": 677,
+ "n_questions": 68,
+ "n_outcomes": 4,
+ "n_pairs": 272,
+ "recode": {
+  "luna": {
+   "share_changed": 0.6543055555555556,
+   "groups": 576,
+   "groups_overall_fallback": 0,
+   "max_share_dev_x_n": 0.7606382978723403
+  },
+  "sol": {
+   "share_changed": 0.6504166666666666,
+   "groups": 576,
+   "groups_overall_fallback": 0,
+   "max_share_dev_x_n": 0.7606382978723403
+  },
+  "astra": {
+   "share_changed": 0.6594444444444445,
+   "groups": 576,
+   "groups_overall_fallback": 0,
+   "max_share_dev_x_n": 0.7606382978723403
+  },
+  "haiku": {
+   "share_changed": 0.7484027777777778,
+   "groups": 576,
+   "groups_overall_fallback": 0,
+   "max_share_dev_x_n": 0.7606382978723403
+  },
+  "sonnet": {
+   "share_changed": 0.6369444444444444,
+   "groups": 576,
+   "groups_overall_fallback": 0,
+   "max_share_dev_x_n": 0.7606382978723403
+  },
+  "opus": {
+   "share_changed": 0.6436805555555556,
+   "groups": 576,
+   "groups_overall_fallback": 0,
+   "max_share_dev_x_n": 0.7606382978723403
+  }
+ },
+ "personas200_rows_in_repeated_profiles": 74,
+ "personas200_distinct_profiles": 156,
+ "p2000": {
+  "luna": {
+   "n": 2000,
+   "sources_in_T": 655,
+   "matched_rows_in_repeated_profiles": 387,
+   "pairs_measured": 272
+  },
+  "haiku": {
+   "n": 2000,
+   "sources_in_T": 655,
+   "matched_rows_in_repeated_profiles": 387,
+   "pairs_measured": 272
+  }
+ },
+ "outcomes": [
+  "T1",
+  "T2",
+  "T3",
+  "T4"
+ ],
+ "targets": [
+  "v017",
+  "v071",
+  "v050",
+  "v041"
+ ],
+ "scale": [
+  "binary",
+  "binary",
+  "binary",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "binary",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal"
+ ],
+ "tscale": [
+  "ordinal",
+  "ordinal",
+  "ordinal",
+  "ordinal"
+ ]
+}

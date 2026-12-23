@@ -1,0 +1,573 @@
+{
+ "problem": "nhis2025",
+ "n_T": 1000,
+ "outcomes": {
+  "T1": {
+   "target_id": "SHTFLU12M_A",
+   "scale_type": "binary",
+   "event_codes": [
+    1
+   ],
+   "event_classes": [
+    0
+   ],
+   "event_rule": "two codes: the first code as listed",
+   "event_rate_T": 0.45951417004048584,
+   "n_valid_T": 988,
+   "predictors": [
+    {
+     "label": "Q54",
+     "item_id": "RX12M_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.2566760917011011,
+     "n_pairs_T": 986,
+     "valid_T": 0.991
+    },
+    {
+     "label": "Q58",
+     "item_id": "SHTCVD192_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.5219449310181546,
+     "n_pairs_T": 984,
+     "valid_T": 0.986
+    },
+    {
+     "label": "Q59",
+     "item_id": "SHTPNUEV_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.3665035150447191,
+     "n_pairs_T": 964,
+     "valid_T": 0.967
+    },
+    {
+     "label": "Q60",
+     "item_id": "EYEEX12M_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.24863118843399754,
+     "n_pairs_T": 986,
+     "valid_T": 0.99
+    },
+    {
+     "label": "Q101",
+     "item_id": "EMPLASTWK_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": 0.21575271173585397,
+     "n_pairs_T": 972,
+     "valid_T": 0.976
+    }
+   ],
+   "n_eligible_predictors": 104,
+   "sixth_abs_spearman": 0.20407585695556482
+  },
+  "T2": {
+   "target_id": "VIRAPP12M_A",
+   "scale_type": "binary",
+   "event_codes": [
+    1
+   ],
+   "event_classes": [
+    0
+   ],
+   "event_rule": "two codes: the first code as listed",
+   "event_rate_T": 0.26814516129032256,
+   "n_valid_T": 992,
+   "predictors": [
+    {
+     "label": "Q54",
+     "item_id": "RX12M_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.20468680898867223,
+     "n_pairs_T": 989,
+     "valid_T": 0.991
+    },
+    {
+     "label": "Q64",
+     "item_id": "ANXMED_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.1642469820281162,
+     "n_pairs_T": 986,
+     "valid_T": 0.988
+    },
+    {
+     "label": "Q67",
+     "item_id": "MHTHRPY_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.2550889873467414,
+     "n_pairs_T": 985,
+     "valid_T": 0.987
+    },
+    {
+     "label": "Q73",
+     "item_id": "PHQ84_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3
+     },
+     "range_rank": 3,
+     "spearman_T": 0.18118723031498393,
+     "n_pairs_T": 979,
+     "valid_T": 0.981
+    },
+    {
+     "label": "Q81",
+     "item_id": "GAD74_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3
+     },
+     "range_rank": 3,
+     "spearman_T": 0.17719851322129052,
+     "n_pairs_T": 976,
+     "valid_T": 0.978
+    }
+   ],
+   "n_eligible_predictors": 104,
+   "sixth_abs_spearman": 0.15663357950992995
+  },
+  "T3": {
+   "target_id": "LSATIS4_A",
+   "scale_type": "ordinal",
+   "event_codes": [
+    3,
+    4
+   ],
+   "event_classes": [
+    2,
+    3
+   ],
+   "event_rule": "ordered, 4 codes: the upper half",
+   "event_rate_T": 0.043043043043043044,
+   "n_valid_T": 999,
+   "predictors": [
+    {
+     "label": "Q18",
+     "item_id": "WPHQOL_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.27298551309850994,
+     "n_pairs_T": 999,
+     "valid_T": 1.0
+    },
+    {
+     "label": "Q38",
+     "item_id": "SOCSCLPAR_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3
+     },
+     "range_rank": 3,
+     "spearman_T": 0.2683810258074338,
+     "n_pairs_T": 998,
+     "valid_T": 0.999
+    },
+    {
+     "label": "Q39",
+     "item_id": "SOCWRKLIM_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.25907213198930357,
+     "n_pairs_T": 999,
+     "valid_T": 1.0
+    },
+    {
+     "label": "Q71",
+     "item_id": "PHQ82_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3
+     },
+     "range_rank": 3,
+     "spearman_T": 0.27236504039192005,
+     "n_pairs_T": 979,
+     "valid_T": 0.98
+    },
+    {
+     "label": "Q77",
+     "item_id": "PHQ88_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3
+     },
+     "range_rank": 3,
+     "spearman_T": 0.2510098530239322,
+     "n_pairs_T": 979,
+     "valid_T": 0.98
+    }
+   ],
+   "n_eligible_predictors": 104,
+   "sixth_abs_spearman": 0.24490115937314172
+  },
+  "T4": {
+   "target_id": "DENDL12M_A",
+   "scale_type": "binary",
+   "event_codes": [
+    1
+   ],
+   "event_classes": [
+    0
+   ],
+   "event_rule": "two codes: the first code as listed",
+   "event_rate_T": 0.18775100401606426,
+   "n_valid_T": 996,
+   "predictors": [
+    {
+     "label": "Q44",
+     "item_id": "PAYWORRY_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2
+     },
+     "range_rank": 2,
+     "spearman_T": -0.3853683701314756,
+     "n_pairs_T": 996,
+     "valid_T": 0.997
+    },
+    {
+     "label": "Q47",
+     "item_id": "DENNG12M_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.7010732350928985,
+     "n_pairs_T": 996,
+     "valid_T": 0.996
+    },
+    {
+     "label": "Q51",
+     "item_id": "MEDDL12M_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.37141954169904745,
+     "n_pairs_T": 995,
+     "valid_T": 0.995
+    },
+    {
+     "label": "Q52",
+     "item_id": "MEDNG12M_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.32574220797691594,
+     "n_pairs_T": 994,
+     "valid_T": 0.994
+    },
+    {
+     "label": "Q69",
+     "item_id": "MHTHND_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.2312457887272103,
+     "n_pairs_T": 989,
+     "valid_T": 0.989
+    }
+   ],
+   "n_eligible_predictors": 104,
+   "sixth_abs_spearman": 0.18381863784490426
+  },
+  "T5": {
+   "target_id": "PHSTAT_A",
+   "scale_type": "ordinal",
+   "event_codes": [
+    4,
+    5
+   ],
+   "event_classes": [
+    3,
+    4
+   ],
+   "event_rule": "ordered, 5 codes: the upper half",
+   "event_rate_T": 0.164,
+   "n_valid_T": 1000,
+   "predictors": [
+    {
+     "label": "Q18",
+     "item_id": "WPHQOL_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.36483219541635226,
+     "n_pairs_T": 1000,
+     "valid_T": 1.0
+    },
+    {
+     "label": "Q21",
+     "item_id": "WPHPHYSA_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.39510413608960154,
+     "n_pairs_T": 999,
+     "valid_T": 0.999
+    },
+    {
+     "label": "Q25",
+     "item_id": "WPHMANGH_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+     },
+     "range_rank": 4,
+     "spearman_T": 0.35490140162077666,
+     "n_pairs_T": 1000,
+     "valid_T": 1.0
+    },
+    {
+     "label": "Q30",
+     "item_id": "DIFF_A",
+     "scale_type": "ordinal",
+     "codes_ascending": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3
+     },
+     "range_rank": 3,
+     "spearman_T": 0.43076835963402266,
+     "n_pairs_T": 999,
+     "valid_T": 0.999
+    },
+    {
+     "label": "Q39",
+     "item_id": "SOCWRKLIM_A",
+     "scale_type": "binary",
+     "codes_ascending": [
+      1,
+      2
+     ],
+     "rank_of_code": {
+      "1": 0,
+      "2": 1
+     },
+     "range_rank": 1,
+     "spearman_T": -0.3613764730230637,
+     "n_pairs_T": 1000,
+     "valid_T": 1.0
+    }
+   ],
+   "n_eligible_predictors": 104,
+   "sixth_abs_spearman": 0.32056957915328205
+  }
+ },
+ "dropped": {},
+ "n_candidates_ord_bin": 104,
+ "n_candidates_valid80": 104
+}

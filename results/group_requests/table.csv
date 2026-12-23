@@ -1,0 +1,7 @@
+model,population,n_personas,rho,lo,hi,equivalent,eq_lo,eq_hi,flag,curve_route,equivalent_allpairs_curve,rho_V0,equivalent_V0_fmt,n_surveys,mean_pairs_per_survey,n_draws_undefined
+luna,one_per_request,200,0.1837,0.0825,0.3017,25,7.4,72,interpolated,personas|luna,24,0.1677,20,10,329.6000,0
+luna,ten_per_request,200,0.2819,0.1966,0.3816,64,27,205,interpolated,personas|luna,63,0.2766,61,10,453.4000,0
+luna,direct,,0.3316,0.2178,0.4521,98,39,263,interpolated,direct|luna,98,,,10,,0
+haiku,one_per_request,200,0.2139,0.1119,0.3339,32,15,61,interpolated,personas|haiku,32,0.2164,33,10,475.5000,0
+haiku,ten_per_request,200,0.2569,0.1615,0.3675,48,23,99,interpolated,personas|haiku,49,0.2611,50,10,529.4000,0
+haiku,direct,,0.2839,0.1819,0.3894,64,32,136,interpolated,direct|haiku,64,,,10,,0

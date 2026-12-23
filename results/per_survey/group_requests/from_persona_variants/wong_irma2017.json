@@ -1,0 +1,15 @@
+{
+ "survey": "wong_irma2017",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 285,
+   "n_pairs": 375,
+   "people_fully_parsed": 188
+  },
+  "haiku": {
+   "n_pairs_defined": 320,
+   "n_pairs": 375,
+   "people_fully_parsed": 200
+  }
+ }
+}

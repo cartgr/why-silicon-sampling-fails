@@ -1,0 +1,117 @@
+{
+ "data": "examr",
+ "seed": 1,
+ "lr": 0.0001,
+ "steps": 2000,
+ "order_sha256": "70cf57f0f3d24ac3e922b88a4da74f3615de8584955d4058a6613934fcac4c65",
+ "validation": {
+  "0": {
+   "loss": -0.7104133491516114,
+   "n": 500,
+   "objective": "minus mean probability of the response",
+   "first_response_token_top1": 0.88,
+   "log_loss_per_example": 0.4823843967914581,
+   "mean_probability_of_response": 0.7104133491516114
+  },
+  "500": {
+   "loss": -0.8729397668838501,
+   "n": 500,
+   "objective": "minus mean probability of the response",
+   "first_response_token_top1": 0.874,
+   "log_loss_per_example": 1.6266510137913117,
+   "mean_probability_of_response": 0.8729397668838501
+  },
+  "1000": {
+   "loss": -0.8854541492462158,
+   "n": 500,
+   "objective": "minus mean probability of the response",
+   "first_response_token_top1": 0.886,
+   "log_loss_per_example": 1.6927777898060228,
+   "mean_probability_of_response": 0.8854541492462158
+  },
+  "2000": {
+   "loss": -0.8891744518280029,
+   "n": 500,
+   "objective": "minus mean probability of the response",
+   "first_response_token_top1": 0.888,
+   "log_loss_per_example": 2.0390167957223455,
+   "mean_probability_of_response": 0.8891744518280029
+  }
+ },
+ "check": {
+  "0": {
+   "n": 500,
+   "log_loss": 0.48238439801335337,
+   "share_correct_letter_on_top_full_vocabulary": 0.88,
+   "share_correct_letter_on_top_among_letters": 0.882,
+   "mean_probability_of_correct_letter": 0.710413350100629,
+   "mean_probability_on_the_four_letters": 0.8720742263165449,
+   "mean_top_letter_probability": 0.8643951693422943,
+   "mean_letter_entropy": 0.38439008915800704,
+   "n_wrong": 59,
+   "mean_top_letter_probability_when_wrong": 0.6405982228354353
+  },
+  "500": {
+   "n": 500,
+   "log_loss": 1.6273820842735314,
+   "share_correct_letter_on_top_full_vocabulary": 0.874,
+   "share_correct_letter_on_top_among_letters": 0.874,
+   "mean_probability_of_correct_letter": 0.8729227249469025,
+   "mean_probability_on_the_four_letters": 0.9999517931869278,
+   "mean_top_letter_probability": 0.9904432816094636,
+   "mean_letter_entropy": 0.021342240559895965,
+   "n_wrong": 63,
+   "mean_top_letter_probability_when_wrong": 0.9649393829472486
+  },
+  "1000": {
+   "n": 500,
+   "log_loss": 1.692777673874862,
+   "share_correct_letter_on_top_full_vocabulary": 0.886,
+   "share_correct_letter_on_top_among_letters": 0.886,
+   "mean_probability_of_correct_letter": 0.8854542748604823,
+   "mean_probability_on_the_four_letters": 0.9999997048246888,
+   "mean_top_letter_probability": 0.9955199794672894,
+   "mean_letter_entropy": 0.011229178938058818,
+   "n_wrong": 57,
+   "mean_top_letter_probability_when_wrong": 0.9733014284498339
+  },
+  "2000": {
+   "n": 500,
+   "log_loss": 2.039016797482633,
+   "share_correct_letter_on_top_full_vocabulary": 0.888,
+   "share_correct_letter_on_top_among_letters": 0.888,
+   "mean_probability_of_correct_letter": 0.8891744496174201,
+   "mean_probability_on_the_four_letters": 0.9999999938301897,
+   "mean_top_letter_probability": 0.994775120044523,
+   "mean_letter_entropy": 0.012378614680098505,
+   "n_wrong": 56,
+   "mean_top_letter_probability_when_wrong": 0.966937979265535
+  }
+ },
+ "train_loss_by_100": [
+  -0.8659850695729255,
+  -0.8868931241333484,
+  -0.9124667170643807,
+  -0.9031997641921043,
+  -0.896680034250021,
+  -0.8940071057528257,
+  -0.9025497896969319,
+  -0.9102456134557724,
+  -0.9013587555289269,
+  -0.9038469861447811,
+  -0.9083147652447223,
+  -0.9011674600839615,
+  -0.902445066422224,
+  -0.896200291365385,
+  -0.8968897420167923,
+  -0.906239183396101,
+  -0.8986381229013205,
+  -0.8964665587991476,
+  -0.8952795772254467,
+  -0.8953327652812004
+ ],
+ "n_train_examples": 87029,
+ "seconds": 2308.722552537918,
+ "train_seconds": 2222.4855737686157,
+ "gpu": "NVIDIA H200"
+}

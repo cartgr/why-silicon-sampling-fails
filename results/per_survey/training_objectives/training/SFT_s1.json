@@ -1,0 +1,33 @@
+{
+ "data": "sft",
+ "seed": 1,
+ "lr": 0.0001,
+ "steps": 2000,
+ "pilot": false,
+ "validation": {
+  "0": {
+   "loss": 1.5725983461041924,
+   "n": 35238,
+   "first_response_token_top1": 0.428
+  },
+  "500": {
+   "loss": 1.5039123120755287,
+   "n": 35238,
+   "first_response_token_top1": 0.486
+  },
+  "1000": {
+   "loss": 1.5206228574820684,
+   "n": 35238,
+   "first_response_token_top1": 0.48
+  },
+  "2000": {
+   "loss": 1.6212290846074817,
+   "n": 35238,
+   "first_response_token_top1": 0.488
+  }
+ },
+ "n_train_examples": 13599,
+ "seconds": 1552.0335080623627,
+ "train_seconds": 1544.3176219463348,
+ "gpu": "NVIDIA H200"
+}

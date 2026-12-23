@@ -1,0 +1,15 @@
+{
+ "survey": "covidistress2020",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 336,
+   "n_pairs": 336,
+   "people_fully_parsed": 200
+  },
+  "haiku": {
+   "n_pairs_defined": 336,
+   "n_pairs": 336,
+   "people_fully_parsed": 200
+  }
+ }
+}

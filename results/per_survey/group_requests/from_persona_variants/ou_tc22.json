@@ -1,0 +1,15 @@
+{
+ "survey": "ou_tc22",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 345,
+   "n_pairs": 370,
+   "people_fully_parsed": 200
+  },
+  "haiku": {
+   "n_pairs_defined": 370,
+   "n_pairs": 370,
+   "people_fully_parsed": 200
+  }
+ }
+}

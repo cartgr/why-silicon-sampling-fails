@@ -1,0 +1,15 @@
+{
+ "survey": "nhis2023_adult",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 700,
+   "n_pairs": 955,
+   "people_fully_parsed": 148
+  },
+  "haiku": {
+   "n_pairs_defined": 840,
+   "n_pairs": 955,
+   "people_fully_parsed": 134
+  }
+ }
+}

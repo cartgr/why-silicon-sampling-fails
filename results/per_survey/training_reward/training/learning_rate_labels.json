@@ -1,0 +1,8 @@
+{
+ "data": "labels",
+ "held_out_log_loss_against_a_rater_at_step_300": {
+  "1e-4": 1.044265097618103,
+  "3e-4": 1.042465880393982
+ },
+ "chosen": "3e-4"
+}

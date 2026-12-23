@@ -1,0 +1,15 @@
+{
+ "survey": "sussex_music2024",
+ "models": {
+  "luna": {
+   "n_pairs_defined": 620,
+   "n_pairs": 660,
+   "people_fully_parsed": 190
+  },
+  "haiku": {
+   "n_pairs_defined": 650,
+   "n_pairs": 660,
+   "people_fully_parsed": 186
+  }
+ }
+}

@@ -1,0 +1,5 @@
+population,model,ratio_to_the_500,lo,hi,mean_entropy_nats,mean_entropy_of_the_500_same_entries,n_entries
+"one persona per request",luna,0.2540,0.2199,0.3001,0.2740,1.0788,6990
+"ten personas of one group per request",luna,0.4731,0.4317,0.5214,0.5108,1.0797,6699
+"one persona per request",haiku,0.3838,0.3379,0.4591,0.4137,1.0779,6994
+"ten personas of one group per request",haiku,0.6069,0.5648,0.6633,0.6539,1.0775,6868

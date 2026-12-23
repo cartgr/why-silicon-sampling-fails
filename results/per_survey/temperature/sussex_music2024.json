@@ -1,0 +1,67 @@
+{
+ "T10": {
+  "signature": {
+   "S1": 0.8694124003120542,
+   "S2_H_pop": 0.2764906177653712,
+   "S2_H_real": 1.3215672749586174
+  },
+  "answers_valid_share": 0.9999242424242424,
+  "outcomes_valid_share": 1.0,
+  "parse": {
+   "personas_failed": 0,
+   "answers_unparsed": 0
+  }
+ },
+ "T15": {
+  "signature": {
+   "S1": 0.8594563011085502,
+   "S2_H_pop": 0.2992328778244203,
+   "S2_H_real": 1.3215672749586174
+  },
+  "answers_valid_share": 0.9997727272727273,
+  "outcomes_valid_share": 1.0,
+  "parse": {
+   "personas_failed": 0,
+   "answers_unparsed": 0
+  }
+ },
+ "STORED_NONE": {
+  "signature": {
+   "S1": 0.8703614625500439,
+   "S2_H_pop": 0.2759755149758318,
+   "S2_H_real": 1.3215672749586174
+  },
+  "answers_valid_share": 0.9949242424242424,
+  "outcomes_valid_share": 0.995,
+  "parse": {
+   "personas_failed": 2,
+   "answers_unparsed": 138
+  }
+ },
+ "STORED_LOW": {
+  "signature": {
+   "S1": 0.868222360745884,
+   "S2_H_pop": 0.2765808159601575,
+   "S2_H_real": 1.3215672749586174
+  },
+  "answers_valid_share": 0.999810606060606,
+  "outcomes_valid_share": 1.0,
+  "parse": {
+   "personas_failed": 3,
+   "answers_unparsed": 5
+  }
+ },
+ "T15P": {
+  "signature": {
+   "S1": 0.8587119979031744,
+   "S2_H_pop": 0.3047371393806876,
+   "S2_H_real": 1.3215672749586174
+  },
+  "answers_valid_share": 0.9998484848484849,
+  "outcomes_valid_share": 1.0,
+  "parse": {
+   "personas_failed": 0,
+   "answers_unparsed": 0
+  }
+ }
+}

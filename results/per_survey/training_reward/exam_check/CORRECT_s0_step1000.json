@@ -1,0 +1,16 @@
+{
+ "name": "CORRECT_s0_step1000",
+ "data": "examr",
+ "check": {
+  "n": 500,
+  "log_loss": 0.2687609229274094,
+  "share_correct_letter_on_top_full_vocabulary": 0.91,
+  "share_correct_letter_on_top_among_letters": 0.906,
+  "mean_probability_of_correct_letter": 0.8609529265873134,
+  "mean_probability_on_the_four_letters": 0.9998275347011513,
+  "mean_top_letter_probability": 0.9050718334624629,
+  "mean_letter_entropy": 0.2880075907216572,
+  "n_wrong": 47,
+  "mean_top_letter_probability_when_wrong": 0.664763599686616
+ }
+}

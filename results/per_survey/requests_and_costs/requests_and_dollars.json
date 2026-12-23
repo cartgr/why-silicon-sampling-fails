@@ -1,0 +1,194 @@
+{
+ "personas": {
+  "luna": {
+   "requests_charged": 2022,
+   "personas": 2000,
+   "usd": 1.0970622200000018,
+   "tier": [
+    "standard"
+   ]
+  },
+  "sol": {
+   "requests_charged": 2000,
+   "personas": 2000,
+   "usd": 17.964144800000007,
+   "tier": [
+    "standard"
+   ]
+  },
+  "astra": {
+   "requests_charged": 2000,
+   "personas": 2000,
+   "usd": 106.01343700000011,
+   "tier": [
+    "standard"
+   ]
+  },
+  "haiku": {
+   "requests_charged": 2000,
+   "personas": 2000,
+   "usd": 1.2126861949999967,
+   "usd_recorded_batch_tier": 0.6063430974999984,
+   "tier": [
+    "batch"
+   ],
+   "note": "ran on the batch tier; usd is the standard-price equivalent from the recorded tokens"
+  },
+  "sonnet": {
+   "requests_charged": 2000,
+   "personas": 2000,
+   "usd": 23.48346609999999,
+   "tier": [
+    "standard"
+   ]
+  },
+  "opus": {
+   "requests_charged": 2000,
+   "personas": 2000,
+   "usd": 44.31857280000009,
+   "tier": [
+    "standard"
+   ]
+  }
+ },
+ "direct": {
+  "luna": {
+   "answer_shares_and_relationships": {
+    "requests_charged": 1238,
+    "usd": 0.6352275449999999,
+    "tier": [
+     "standard"
+    ]
+   },
+   "regression_effects": {
+    "requests_charged": 48,
+    "usd": 0.017940150000000005,
+    "tier": [
+     "standard"
+    ]
+   },
+   "group_differences": {
+    "requests_charged": 80,
+    "usd": 0.0264643,
+    "tier": [
+     "standard"
+    ]
+   }
+  },
+  "sol": {
+   "answer_shares_and_relationships": {
+    "requests_charged": 1244,
+    "usd": 11.0230047,
+    "tier": [
+     "standard"
+    ]
+   },
+   "regression_effects": {
+    "requests_charged": 48,
+    "usd": 0.253743,
+    "tier": [
+     "standard"
+    ]
+   },
+   "group_differences": {
+    "requests_charged": 80,
+    "usd": 0.36807600000000007,
+    "tier": [
+     "standard"
+    ]
+   }
+  },
+  "astra": {
+   "answer_shares_and_relationships": {
+    "requests_charged": 1238,
+    "usd": 52.43490449999997,
+    "tier": [
+     "standard"
+    ]
+   },
+   "regression_effects": {
+    "requests_charged": 48,
+    "usd": 1.2332149999999997,
+    "tier": [
+     "standard"
+    ]
+   },
+   "group_differences": {
+    "requests_charged": 80,
+    "usd": 1.9607800000000006,
+    "tier": [
+     "standard"
+    ]
+   }
+  },
+  "haiku": {
+   "answer_shares_and_relationships": {
+    "requests_charged": 1238,
+    "usd": 0.5688183999999997,
+    "tier": [
+     "standard"
+    ]
+   },
+   "regression_effects": {
+    "requests_charged": 48,
+    "usd": 0.0127456,
+    "tier": [
+     "standard"
+    ]
+   },
+   "group_differences": {
+    "requests_charged": 80,
+    "usd": 0.019142700000000002,
+    "tier": [
+     "standard"
+    ]
+   }
+  },
+  "sonnet": {
+   "answer_shares_and_relationships": {
+    "requests_charged": 1238,
+    "usd": 9.995238000000006,
+    "tier": [
+     "standard"
+    ]
+   },
+   "regression_effects": {
+    "requests_charged": 48,
+    "usd": 0.25615200000000005,
+    "tier": [
+     "standard"
+    ]
+   },
+   "group_differences": {
+    "requests_charged": 80,
+    "usd": 0.3723340000000001,
+    "tier": [
+     "standard"
+    ]
+   }
+  },
+  "opus": {
+   "answer_shares_and_relationships": {
+    "requests_charged": 1238,
+    "usd": 26.580448000000008,
+    "tier": [
+     "standard"
+    ]
+   },
+   "regression_effects": {
+    "requests_charged": 48,
+    "usd": 0.8082560000000001,
+    "tier": [
+     "standard"
+    ]
+   },
+   "group_differences": {
+    "requests_charged": 80,
+    "usd": 0.9903079999999996,
+    "tier": [
+     "standard"
+    ]
+   }
+  }
+ }
+}
